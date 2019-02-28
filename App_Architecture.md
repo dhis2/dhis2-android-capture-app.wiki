@@ -7,7 +7,7 @@ The dhis2 app main components are:
 
 Both SDK and Rule engine are consumed by the app as dependencies in the **build.gradle** file:
 
-`implementation "org.hisp.dhis:android-core:<sdh_version>`
+`implementation "org.hisp.dhis:android-core:<sdk_version>`
 
 `implementation "org.hisp.dhis.rules:rule-engine:<rule_engine_version>"`
 

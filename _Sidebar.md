@@ -4,6 +4,7 @@
   * [Usecase classes](https://github.com/dhis2/dhis2-android-capture-app/wiki/usecase_example)
   * [Dagger](https://github.com/dhis2/dhis2-android-capture-app/wiki/Dagger)
   * [RxJava](https://github.com/dhis2/dhis2-android-capture-app/wiki/RxJava)
+  * [Forms](https://github.com/dhis2/dhis2-android-capture-app/wiki/forms)
 * [SDK](https://github.com/dhis2/dhis2-android-capture-app/wiki/SDK)
 * [Rule Engine](https://github.com/dhis2/dhis2-android-capture-app/wiki/Rule_Engine)
 * [Contributions](https://github.com/dhis2/dhis2-android-capture-app/wiki/Contributions)

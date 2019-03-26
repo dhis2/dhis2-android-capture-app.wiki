@@ -1,7 +1,12 @@
 # How to
 
-In order to run this project in Android Studio. Please follow these steps:
-1. **Clone** the project. In Android Studio select File -> New -> Project From Version Control -> Git (Use the repository url or **fork** it first to your own repository)
-1. Once the project is cloned, you should be able to build and run the code as it is from the **master** branch.
+In order to run this project in Android Studio. Please follow use:
+* Clone the project:
+`git clone --recurse-submodules https://github.com/dhis2/dhis2-android-capture-app.git`
+* In the app build.gradle file:
 
-Note: Development branches could be using the sdk or rule engine as a module. In the future we will provide more information on how to do build the project this way.
+Comment `implementation project(":core")` and `implementation project(":dhis2-rule-engine")` and un-comment `implementation("org.hisp.dhis:android-core:${libraries.dhis2sdk}") {
+        exclude group: "org.hisp.dhis", module: "core-rules"
+    }` and `implementation "org.hisp.dhis.rules:rule-engine:${libraries.ruleEngine}` to use the release versions of these modules. Or target the master branches from the submodules. For the rule engine, you may need to add a custom build.gradle to support it.
+
+Note: Development branches could be using the sdk or rule engine as a module, they usually target develop/development branches for these modules.

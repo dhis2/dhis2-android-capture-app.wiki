@@ -1,5 +1,5 @@
 * [Home](https://github.com/dhis2/dhis2-android-capture-app/wiki/Home)
-* [How to build the DHIS2 Android APK](https://github.com/dhis2/dhis2-android-capture-app/wiki/Cloning)
+* [How to build the DHIS2 Android APK](https://github.com/dhis2/dhis2-android-capture-app/wiki/How-to-build-the-APK)
   * [Getting the source code](https://github.com/dhis2/dhis2-android-capture-app/wiki/getting_source_code)
   * [Working with different branches](https://github.com/dhis2/dhis2-android-capture-app/wiki/working_with_branches)
   * [Modifying the APK](https://github.com/dhis2/dhis2-android-capture-app/wiki/modifying_apk)

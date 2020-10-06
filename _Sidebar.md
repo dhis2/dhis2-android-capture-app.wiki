@@ -11,5 +11,5 @@
   * [Forms](https://github.com/dhis2/dhis2-android-capture-app/wiki/forms)
 * [SDK](https://github.com/dhis2/dhis2-android-capture-app/wiki/SDK)
 * [Rule Engine](https://github.com/dhis2/dhis2-android-capture-app/wiki/Rule_Engine)
-  * [Debugging program rules](https://github.com/dhis2/dhis2-android-capture-app/wiki/debug_program_rules)
+  * [Debugging program rules](https://github.com/dhis2/dhis2-android-capture-app/wiki/Debugging-the-program-rules)
 * [Contributions](https://github.com/dhis2/dhis2-android-capture-app/wiki/Contributions)

@@ -7,13 +7,13 @@ For the production logo, the process is the same but instead, you will find the 
 
 You should be able to visualize your icons in Android Studio here too.
 
-WIP - Image
+!(Visual Studio Code icons tree)[images/vscode_icons.png]
 
 ## Change package name
 Applications are identified in the app stores by their _applicationId _string which must be unique per store. The official string is com.dhis2. If you try to upload the application to the Google Play store you will get an error message about that. This can also happen in case you are using Mobile Device Management tools that allow you to upload your specific applications. If these applications are going to be stored in the Google Play store as most of them do, you will need to change the _applicationId_.
 If you would like to change the _applicationId_ go to the file build.gradle (Module:app) and scroll down until you see _defaultConfig_
 
-WIP - Image
+!(Visual Studio Code - ApplicationID)[images/vscode_appid.png]
 
 Change “com.dhis2” to the new ID that you want.
 
@@ -26,17 +26,17 @@ Be aware that If you want to upload the APK to the Google Play Store or some oth
 
 For signing the APK you first need a **keystore** that can be easily generated with Android Studio. Go to top menu “Build” > “Generated Signed Bundle / APK”
 
-WIP - Image
+!(Visual Studio Code - Generate APK)[images/vscode_generate_apk.png]
 
 Click on “APK” and ”Next”. Then click on “Create new …”
 
-WIP - Image
+!(Visual Studio Code - Generate APK)[images/vscode_generate_apk2.png]
 
 After you click on “create new…” you will be asked to fill the following form.
 **Key store path**: Choose a path where you want the Keystore to be generated.
 **Password and Alias Password**: Choose two secure passwords (they do not need to be the same). The remaining fields are direct.
 
-WIP - Image
+!(Visual Studio Code - Key Store)[images/vscode_keystore.png]
 
 Now clicks “OK” and then you will have to choose a build variant, “release” is fine, after some time the APKs should be generated and you can find them signed in the path project/app/build/outputs/apk.
 
@@ -47,7 +47,7 @@ You can read more about the signing process in the official Android documentatio
 ## Version name, code and chaning library versions
 Everytime you want to create a new apk updated you will need to increase the version code, for doing so go to the directory /project/buildsystem/dependencies.gradle
 
-WIP - Image
+!(Visual Studio Code - Version Naming)[images/vscode_versions.png]
 
 Then you should increase vCode and change vName to the one you want.
 

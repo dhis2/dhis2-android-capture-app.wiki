@@ -6,7 +6,7 @@ _Note: read more on branches and tags on the git official documentation_
 
 The information published by the DHIS2 Android team whenever there is a new release includes the information needed to compile the application. For example, from this announcement in the DHIS2 community or in the Github release information:
 
-WIP - Image
+|!()[images/community_annoucement.png]<br />Community annoucement|!()[images/release_annoucement.png]<br />Github release|
 
 In both cases we can see that the released App is using:
 * **App**: 2.1.2
@@ -17,11 +17,11 @@ Note: we use semantic versioning to tag the releases of the submodules. Read mor
 
 We need to focus on the App version we want to compile disregarding the SDK and the Rule Engine. In this example we are going to use the 2.1.2 and so, we can click on the release information tag (image on the left) or manually find the tag in the main repository code (image on the right). Both will take us to the same “point in time” where we can get the rest of the information we need.
 
-WIP - Image
+|!()[images/release_info_tag.png]<br />|!()[images/sourceode_info_tag.png]<br />Github release|
 
 By clicking there we will be able to see the tags for the SDK and the RuleEngine if we check the repository:
 
-WIP - Image
+!(SDK and Rule Engine tags)[images/sdk_re_tags.png]
 
 In this case we can obtain that the version 2.1.2 was compiled with:
 * SDK tag: 18d180e
@@ -29,4 +29,4 @@ In this case we can obtain that the version 2.1.2 was compiled with:
 
 In Android Studio we can choose the branches or tags we are going to be working within the bottom right corner (clicking on Git). In this example we are choosing the ones mentioned above:
 
-WIP - Image
+!(Visual Studio Code checkout)[images/vscode_git.png]

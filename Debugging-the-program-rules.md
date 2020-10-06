@@ -6,15 +6,15 @@ Connect your device to the computer and launch Android studio on the computer an
 
 On Android studio launch and attach the debugger:
 
-WIP - Image
+!(Visual Studio Code - Debugger)[images/vscode_debugger.png]
 
 On the code, search for the class RuleEngine.java and set a breakpoint inside the evaluate function:
 
-WIP - Image
+!(Visual Studio Code - Breakpoint)[images/vscode_breakpoint.png]
 
 If you now use the application, it should stop whenever it reaches the process of a program rule. This would allow you to inspect the expression (by going deeper in the debugging process) and see if it's behaving as you expect.
 Check the image below for a quick example of a simplified case. In this case we have stopped the debugging process in a Program Rule which condition we were not sure if it should work or not. 
 
-WIP - Image
+!(Visual Studio Code - Inspect)[images/vscode_inspect.png]
 
 With the debugger stopped at that step we can go by each of the Program Rules and see how they behave by _seeing_ inside them. This combined with the possibility of adding _watchers_ we can see how the Program Rules are evaluated.

@@ -14,7 +14,7 @@ _Note: git allows cloning a smaller portion of the repository to reduce the numb
 
 At this moment you should have a folder structure similar to the one presented in the image below which contains the three main components of the DHIS2 Android App:
 
-!(Source code tree)[images/source_tree.png)
+[[images/source_tree.png|Source code tree]]
 
 ## The three components
 ### The App

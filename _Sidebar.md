@@ -3,7 +3,7 @@
   * [Getting the source code](https://github.com/dhis2/dhis2-android-capture-app/wiki/Getting-the-source-code)
   * [Working with different branches](https://github.com/dhis2/dhis2-android-capture-app/wiki/Working-with-different-branches)
   * [Modifying the APK](https://github.com/dhis2/dhis2-android-capture-app/wiki/Modifying-the-APK)
-  * [Compilation and distribution](https://github.com/dhis2/dhis2-android-capture-app/wiki/getting_source_code)
+  * [Compilation and distribution](https://github.com/dhis2/dhis2-android-capture-app/wiki/Compiling-and-distributing)
 * [App Architecture](https://github.com/dhis2/dhis2-android-capture-app/wiki/App_Architecture)
   * [Usecase classes](https://github.com/dhis2/dhis2-android-capture-app/wiki/usecase_example)
   * [Dagger](https://github.com/dhis2/dhis2-android-capture-app/wiki/Dagger)

@@ -53,7 +53,7 @@ Then you should increase vCode and change vName to the one you want.
 
 ## Configure OpenID / Oauth
 
-Since version 2.4. The DHIS2 android app supports login with an openId or oauth provider. This feature is only available for a custom apk which means it won't be possible to use it without generating a brand new apk file. OpenId has to be enabled in the web as well and the user openid parameter should be configured.
+Since version 2.4. The DHIS2 android app supports login with an openId or oauth provider. This feature is not available by default, you need to add the configuration provided below and distribute your own apk. OpenId has to be enabled in the web as well and the user openid parameter must be configured.
 
 Under the **app/src/main/res/raw** you will find the **openid_config** file.
 

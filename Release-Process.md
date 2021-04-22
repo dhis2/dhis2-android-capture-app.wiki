@@ -40,6 +40,8 @@ Update _new features_ link with the ones that appears at the bottom of the [rele
 ## Google Play release notes
 **Important** Google Play has a 500 character limitation so we have to summarise main features from release documents.
 Notes example:
+
+``` 
 This new version includes the following features:
 - User experience and user interface improvements.
 - Indicator form event programs and data sets.
@@ -48,6 +50,8 @@ This new version includes the following features:
 - Navigate to selected location on maps.
 - Working lists.
 - Stability improvements.
-You can find all details in Jira and Github (github.com/dhis2/dhis2-android-capture-app).
+
+You can find all details in Jira and Github (github.com/dhis2/dhis2-android-capture-app). 
+```
 
 Paste this content in Project root>whatsnew>whatsnew-en-US

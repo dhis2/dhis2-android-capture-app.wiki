@@ -7,7 +7,6 @@
   * Check Rule-engine releaseImplementation version.
   * Update versioncode and versionname.
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
-* Commit all this changes in release branch with the message: `build: xx.xx release`
 
 ***
 
@@ -87,3 +86,11 @@ You can find all details in Jira and Github (github.com/dhis2/dhis2-android-capt
 ```
 
 Paste this content in Project `root>whatsnew>whatsnew-en-US`
+
+## Committing changes
+Commit all these changes in release branch with the message: `build: xx.xx release`
+
+## Merge to master
+After committing changes, C.I is running, once it's passed, proceed to merge release branch into master and develop. For this task, launch manually **EndRegression** Job from Bitrise with the release branch as parameter.
+
+If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.

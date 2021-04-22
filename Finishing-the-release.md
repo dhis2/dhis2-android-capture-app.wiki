@@ -1,5 +1,3 @@
-# Release process (WIP)
-
 ## Check release branch is updated with:
 * master branch targets SDK master branch.
 * In root project buildSystem>dependencies.gradle check:

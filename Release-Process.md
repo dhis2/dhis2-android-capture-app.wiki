@@ -107,3 +107,4 @@ Once we have **confirmation** to perform the release:
 * In Github, publish the draft.
 
 ## Monitoring
+For next days after the release, check Sentry issues to confirm everything works fine.

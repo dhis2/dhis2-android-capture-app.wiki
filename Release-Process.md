@@ -1,11 +1,12 @@
 # Release process (WIP)
 
 ## Check release branch is updated with:
-  * Check master branch targets SDK master branch.
-  * In root project buildSystem>dependencies.gradle check:
-    * Update SDK releaseImplementation version.
-    * Check Rule-engine releaseImplementation version.
-    * Update versioncode and versionname.
+* master branch targets SDK master branch.
+* In root project buildSystem>dependencies.gradle check:
+  * Update SDK releaseImplementation version.
+  * Check Rule-engine releaseImplementation version.
+  * Update versioncode and versionname.
+* In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
 
 ***
 
@@ -59,4 +60,4 @@ This new version includes the following features:
 You can find all details in Jira and Github (github.com/dhis2/dhis2-android-capture-app). 
 ```
 
-Paste this content in Project root>whatsnew>whatsnew-en-US
+Paste this content in Project `root>whatsnew>whatsnew-en-US`

@@ -42,3 +42,12 @@ Update _new features_ link with the ones that appears at the bottom of the [rele
 Notes example:
 This new version includes the following features:
 - User experience and user interface improvements.
+- Indicator form event programs and data sets.
+- Local analytics at TEI level.
+- Display attributes and data elements on maps.
+- Navigate to selected location on maps.
+- Working lists.
+- Stability improvements.
+You can find all details in Jira and Github (github.com/dhis2/dhis2-android-capture-app).
+
+Paste this content in Project root>whatsnew>whatsnew-en-US

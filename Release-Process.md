@@ -91,6 +91,19 @@ Paste this content in Project `root>whatsnew>whatsnew-en-US`
 Commit all these changes in release branch with the message: `build: xx.xx release`
 
 ## Merge to master
-After committing changes, C.I is running, once it's passed, proceed to merge release branch into master and develop. For this task, launch manually **EndRegression** Job from Bitrise with the release branch as parameter.
+After committing changes, C.I will run, once it's passed, proceed to **merge release branch** into **master** and **develop**. For this task, launch manually **EndRegression** Job from Bitrise with the release branch as parameter.
 
 If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
+
+## Publish
+Run **PlaystoreAndGithubDeployment** job from Bitrise, be aware job **must run with master** branch as parameter.
+
+Once the job finishes perform the following checks:
+* In Google Play developer console, check that uploaded APK is in alpha track.
+* In Github, check that there is a draft release for the version.
+
+Once we have **confirmation** to perform the release:
+* In Google Play developer console, move APK to production track.
+* In Github, publish the draft.
+
+## Monitoring

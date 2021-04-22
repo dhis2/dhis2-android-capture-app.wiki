@@ -14,6 +14,6 @@
 * [Rule Engine](https://github.com/dhis2/dhis2-android-capture-app/wiki/Rule_Engine)
   * [Debugging program rules](https://github.com/dhis2/dhis2-android-capture-app/wiki/Debugging-the-program-rules)
 * [Release process](https://github.com/dhis2/dhis2-android-capture-app/wiki/Release-Process)
-  * [Starting the release](https://github.com/dhis2/dhis2-android-capture-app/wiki/CI)
+  * [Starting the release](https://github.com/dhis2/dhis2-android-capture-app/wiki/Starting-the-release)
   * [Finishing the release](https://github.com/dhis2/dhis2-android-capture-app/wiki/Finishing-the-release)
 * [Contributions](https://github.com/dhis2/dhis2-android-capture-app/wiki/Contributions)

@@ -13,7 +13,7 @@
 
 ## Github release notes
     
-In root>RELEASE.md modify using the following template:
+In `root>RELEASE.md` modify using the following template:
 ```
 [TITLE]
 <table> 
@@ -22,7 +22,9 @@ In root>RELEASE.md modify using the following template:
 <td> 
 <img src="https://s3-eu-west-1.amazonaws.com/content.dhis2.org/dhis2-android/android-chrome-384x384.png" width="800"> 
 </td> 
+<td>
 [SUMMARY]
+</td>
 </tr> 
 <tr> 
 <td colspan="2" bgcolor="white"> 
@@ -39,13 +41,15 @@ First line **must** contain release title with the target version: `Android Capt
 ### [SUMMARY]
 Paste the following content in 
 ```
-<td>
 The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.
 The app is compatible and we support <strong>2.35</strong>, <strong>2.34</strong>, <strong>2.33</strong>.  And has no breaking changes with <strong>2.32</strong>, <strong>2.31</strong>, <strong>2.30</strong> and <strong>2.29</strong>.
-</td>
 ```
 
-Update compatible versions with the three last ones and update no breaking changes to the one that has been unsupported (2.33 in this example).
+Update compatible versions with the three last ones:
+`In this example as we release 2.4, the compatible versions would be 2.36, 2.35, 2.34.`
+
+Update no breaking changes with the one that is no longer supported:
+`In this example 2.33 will move from compatible versions to no breaking changes.`
 
 ### [CONTENT] 
 In android-releases (https://github.com/dhis2/dhis2-releases/tree/ANDROID_VERSION/android-releases) copy release document ([example](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)) and paste it.

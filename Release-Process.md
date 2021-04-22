@@ -38,3 +38,7 @@ Update _new features_ link with the ones that appears at the bottom of the [rele
 ***
 
 ## Google Play release notes
+**Important** Google Play has a 500 character limitation so we have to summarise main features from release documents.
+Notes example:
+This new version includes the following features:
+- User experience and user interface improvements.

@@ -52,7 +52,7 @@ Update no breaking changes with the one that is no longer supported:
 `In this example 2.33 will move from compatible versions to no breaking changes.`
 
 ### [CONTENT] 
-In android-releases, copy release document ([example for 2.4](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)) and paste it.
+In android release document ([example for 2.4](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)) copy features content in raw mode (exclude Header info and Release info).
 
 ### Update Jira filters link
 At the bottom of the content body, paste the following paragraphs:

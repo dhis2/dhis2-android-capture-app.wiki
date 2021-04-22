@@ -7,3 +7,29 @@
 
 * add Release notes:
   * Github
+    
+Summary description template:
+
+``<td>The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.`
+`The app is compatible and we support <strong>2.35</strong>, <strong>2.34</strong>, <strong>2.33</strong>.  And has no breaking changes with <strong>2.32</strong>, <strong>2.31</strong>, <strong>2.30</strong> and <strong>2.29</strong>.`
+`</td>``
+
+Update compatible versions with the three last ones and update no breaking changes to the one that has been unsupported (2.33 in this example).
+
+### Content 
+In android-releases (https://github.com/dhis2/dhis2-releases/tree/ANDROID_VERSION/android-releases) copy release document ([example](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)) and paste it in root project folder RELEASE.md.
+Paste:
+<td colspan="2" bgcolor="white">
+(content from 
+</td>
+
+###Update Jira filters link
+At the bottom of the content body, paste the following paragraphs:
+
+You can find in Jira details on the [new features](https://jira.dhis2.org/issues/?filter=11918) and [bugs fixed](https://jira.dhis2.org/issues/?filter=11919) in this version.
+
+Remember to check the [documentation](https://www.dhis2.org/android-documentation) for detailed information of the features included in the App and how to configure DHIS2 to use it.
+
+Please create a [Jira](https://jira.dhis2.org/secure/Dashboard.jspa) Issue if you find a bug or you want to propose a new functionality. \[Project: Android App for DHIS2 | Component: AndroidApp].
+
+Update _new features_ link with the ones that appears at the bottom of the [release document](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)

@@ -51,9 +51,9 @@ Everytime you want to create a new apk updated you will need to increase the ver
 
 Then you should increase vCode and change vName to the one you want.
 
-## Configure OpenID / Oauth
+## Configure OpenID / OAuth
 
-Since version 2.4. The DHIS2 android app supports login with an openId or oauth provider. This feature is not available by default, you need to add the configuration provided below and distribute your own apk. OpenId has to be enabled in the web as well and the user openid parameter must be configured.
+Since version 2.4. The DHIS2 android app supports login with an OpenID or Oauth provider. This feature is not available by default, you need to add the configuration provided below and distribute your own apk. OpenID has to be enabled in the web as well and the user OpenID parameter must be configured.
 
 Under the **app/src/main/res/raw** you will find the **openid_config** file.
 
@@ -81,7 +81,7 @@ How you should fill this file depends on the provider you are using. The followi
     "tokenUrl": null
 }
 ```
-For openId providers it is **recommended** to use the discoveryUri parameter if possible instead of the authorizationUrl and tokenUrl.
+For OpenID providers it is **recommended** to use the discoveryUri parameter if possible instead of the authorizationUrl and tokenUrl.
 
 The next step is to modify the **AndroidManifest.xml** file. In this file you will find the following code and will need to replace the scheme so that the android app can be relaunched after a successful login.
 
@@ -101,7 +101,7 @@ The next step is to modify the **AndroidManifest.xml** file. In this file you wi
 Following our example, the Google scheme would be:
 `com.googleusercontent.apps.CLIEND_ID_PREFIX`
 
-### Openid providers and configuration guidelines
+### OpenID providers and configuration guidelines
 Here you will find a list of available providers and how to get any info needed to set the **openid_config** file.
 * [Google](https://github.com/openid/AppAuth-Android/blob/master/app/README-Google.md)
 * [GitHub](https://docs.github.com/en/developers/apps/authorizing-oauth-apps)

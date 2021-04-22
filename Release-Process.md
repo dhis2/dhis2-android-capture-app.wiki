@@ -13,8 +13,31 @@
 
 ## Github release notes
     
-### Summary description template:
+In root>RELEASE.md modify using the following template:
+```
+[TITLE]
+<table> 
+<tbody> 
+<tr> 
+<td> 
+<img src="https://s3-eu-west-1.amazonaws.com/content.dhis2.org/dhis2-android/android-chrome-384x384.png" width="800"> 
+</td> 
+[SUMMARY]
+</tr> 
+<tr> 
+<td colspan="2" bgcolor="white"> 
+[CONTENT]
+</td> 
+</tr> 
+</tbody> 
+</table>
+```
 
+### [TITLE]
+First line **must** contain release title with the target version: `Android Capture App for DHIS 2 (vX.XX)`
+
+### [SUMMARY]
+Paste the following content in 
 ```
 <td>
 The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.
@@ -24,12 +47,8 @@ The app is compatible and we support <strong>2.35</strong>, <strong>2.34</strong
 
 Update compatible versions with the three last ones and update no breaking changes to the one that has been unsupported (2.33 in this example).
 
-### Content 
-In android-releases (https://github.com/dhis2/dhis2-releases/tree/ANDROID_VERSION/android-releases) copy release document ([example](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)) and paste it in root project folder RELEASE.md.
-Paste:
-<td colspan="2" bgcolor="white">
-(content from 
-</td>
+### [CONTENT] 
+In android-releases (https://github.com/dhis2/dhis2-releases/tree/ANDROID_VERSION/android-releases) copy release document ([example](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)) and paste it.
 
 ### Update Jira filters link
 At the bottom of the content body, paste the following paragraphs:

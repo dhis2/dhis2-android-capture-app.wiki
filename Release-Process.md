@@ -39,7 +39,7 @@ In `root>RELEASE.md` modify using the following template:
 First line **must** contain release title with the target version: `Android Capture App for DHIS 2 (vX.XX)`
 
 ### [SUMMARY]
-Paste the following content in 
+Paste the following content:
 ```
 The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.
 The app is compatible and we support <strong>2.35</strong>, <strong>2.34</strong>, <strong>2.33</strong>.  And has no breaking changes with <strong>2.32</strong>, <strong>2.31</strong>, <strong>2.30</strong> and <strong>2.29</strong>.

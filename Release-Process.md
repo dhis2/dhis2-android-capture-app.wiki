@@ -7,6 +7,7 @@
   * Check Rule-engine releaseImplementation version.
   * Update versioncode and versionname.
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
+* Commit all this changes in release branch with the message: `build: xx.xx release`
 
 ***
 

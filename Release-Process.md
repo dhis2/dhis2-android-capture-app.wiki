@@ -1,9 +1,11 @@
 # Release process (WIP)
 
 ## Check release branch is updated with:
-  * Update SDK releaseImplementation version.
-  * Check Rule-engine releaseImplementation version.
   * Check master branch targets SDK master branch.
+  * In root project buildSystem>dependencies.gradle check:
+    * Update SDK releaseImplementation version.
+    * Check Rule-engine releaseImplementation version.
+    * Update versioncode and versionname.
 
 ***
 
@@ -11,9 +13,12 @@
     
 ### Summary description template:
 
-``<td>The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.`
-`The app is compatible and we support <strong>2.35</strong>, <strong>2.34</strong>, <strong>2.33</strong>.  And has no breaking changes with <strong>2.32</strong>, <strong>2.31</strong>, <strong>2.30</strong> and <strong>2.29</strong>.`
-`</td>``
+```
+<td>
+The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.
+The app is compatible and we support <strong>2.35</strong>, <strong>2.34</strong>, <strong>2.33</strong>.  And has no breaking changes with <strong>2.32</strong>, <strong>2.31</strong>, <strong>2.30</strong> and <strong>2.29</strong>.
+</td>
+```
 
 Update compatible versions with the three last ones and update no breaking changes to the one that has been unsupported (2.33 in this example).
 

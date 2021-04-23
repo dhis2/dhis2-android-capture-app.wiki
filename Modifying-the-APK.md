@@ -101,6 +101,10 @@ The next step is to modify the **AndroidManifest.xml** file. In this file you wi
 Following our example, the Google scheme would be:
 `com.googleusercontent.apps.CLIEND_ID_PREFIX`
 
+When launching the app, a new button will be displayed in the login screen.
+
+[[images/vscode_keystore.png|Visual Studio Code - Key Store]]
+
 ### OpenID providers and configuration guidelines
 Here you will find a list of available providers and how to get any info needed to set the **openid_config** file.
 * [Google](https://github.com/openid/AppAuth-Android/blob/master/app/README-Google.md)

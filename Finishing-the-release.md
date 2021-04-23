@@ -3,7 +3,6 @@
 * In root project buildSystem>dependencies.gradle check:
   * Update SDK releaseImplementation version.
   * Check Rule-engine releaseImplementation version.
-  * Update versioncode and versionname.
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
 
 ***

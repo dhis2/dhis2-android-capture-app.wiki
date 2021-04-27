@@ -103,7 +103,7 @@ Following our example, the Google scheme would be:
 
 When launching the app, a new button will be displayed in the login screen.
 
-[[images/vscode_keystore.png|Visual Studio Code - Key Store]]
+<img src="https://raw.githubusercontent.com/wiki/dhis2/dhis2-android-capture-app/images/openid_login.png" width="25%" />
 
 ### OpenID providers and configuration guidelines
 Here you will find a list of available providers and how to get any info needed to set the **openid_config** file.

@@ -104,4 +104,8 @@ Once we have **confirmation** to perform the release:
 * In Github, publish the draft.
 
 ## Monitoring
-For next days after the release, check Sentry issues to confirm everything works fine.
+Once the release is live, is time to check that everything is working as expected:
+* Check Sentry releases section to see the crash free rate, it shouldn't decrease.
+* Check Sentry issues section for new issues or existing happening again.
+* In check Google play reviews and in DHIS2 community if there is any specific issue reported by users.
+* Once adoption is over 25%, and everything works as expected, we can set the release as success.

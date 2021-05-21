@@ -1,4 +1,3 @@
-[Add workflow]
 # Milestones
 * Our work cadence is split in **3 weeks** cycles called milestones. 
 * The team will do a **milestone planning** meeting to add the estimated work scope based on a **prioritized backlog**.

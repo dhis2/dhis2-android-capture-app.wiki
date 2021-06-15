@@ -106,7 +106,7 @@ After committing changes, C.I will run, once it's passed, proceed to **merge rel
 
 If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
 
-**Note**: Please keep in mind that after the merge to develop is done, you will need to update the SDK module and point to develop branch.
+**Note**: Please keep in mind that after the merge to develop is done, you will need to update the SDK module and point to develop branch. Also, you will need to increase version code and version name.
 
 ## Publish
 Run **PlaystoreAndGithubDeployment** job from Bitrise, be aware job **must run with master** branch as parameter.

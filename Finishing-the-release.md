@@ -8,7 +8,10 @@
 ***
 
 ## Github release notes
-    
+When generating release notes for bugfixing version you need to execute the python script generateReleaseNotes.py, but before you need to export JIRA_AUTH and FILTER_ID.  
+
+For a feature release you will need to do it manually. Contact @marta / @jose for this.
+
 In `root>RELEASE.md` modify using the following template:
 ```
 [TITLE]
@@ -32,7 +35,7 @@ In `root>RELEASE.md` modify using the following template:
 ```
 
 ### [TITLE]
-First line **must** contain release title with the target version: `Android Capture App for DHIS 2 (vX.XX)`
+First line **must** contain release title with the target version: `Android Capture App for DHIS 2 (vX.XX)` with a blank space after it.
 
 ### [SUMMARY]
 Paste the following content:
@@ -67,7 +70,7 @@ Update _new features_ link and _bug fixes link_ with the ones that appears at th
 
 ## Google Play release notes
 **Important** Google Play has a 500 character limitation so we have to summarise main features from release documents.
-Notes example:
+Notes example for "feature releases":
 
 ``` 
 This new version includes the following features:
@@ -82,6 +85,17 @@ This new version includes the following features:
 You can find all details in Jira and Github (github.com/dhis2/dhis2-android-capture-app). 
 ```
 
+Notes example for "bugfixing releases":
+``` 
+This is a patch version that fixes:
+- ANDROAPP-3983 Cannot use QR to read and populate the search form
+- ANDROAPP-3927 Impossible to add TEI when the program has zero search fields
+- ANDROAPP-3917 With translated DEs, Horizontal/Vertical Options not keeping values selected
+- ANDROAPP-4054 App crashes when searching by Age
+....
+You can find all the details on Jira and Github.
+```
+
 Paste this content in Project `root>whatsnew>whatsnew-en-US`
 
 ## Committing changes
@@ -91,6 +105,8 @@ Commit all these changes in release branch with the message: `build: xx.xx relea
 After committing changes, C.I will run, once it's passed, proceed to **merge release branch** into **master** and **develop**. For this task, launch manually **EndRegression** Job from Bitrise with the release branch as parameter.
 
 If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
+
+**Note**: Please keep in mind that after the merge to develop is done, you will need to update the SDK module and point to develop branch.
 
 ## Publish
 Run **PlaystoreAndGithubDeployment** job from Bitrise, be aware job **must run with master** branch as parameter.

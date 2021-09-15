@@ -110,6 +110,7 @@ If jobs fails means that one of the destination branches has conflicts with the 
 
 ## Publish
 Run **PlaystoreAndGithubDeployment** job from Bitrise, be aware job **must run with master** branch as parameter.
+**NOTE:** Currently the PlaystoreAndGithubDeployment job fails when publishing to Google Play. It is needed to run the job **DeployToGooglePlay**. A jira ticket has been open to fix this issue ([ANDROAPP-4095](https://jira.dhis2.org/browse/ANDROAPP-4095)).
 
 Once the job finishes perform the following checks:
 * In Google Play developer console, check that uploaded APK is in alpha track.

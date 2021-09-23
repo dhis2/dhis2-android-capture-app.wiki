@@ -6,7 +6,7 @@
     * [Configure OpenId / Oauth](https://github.com/dhis2/dhis2-android-capture-app/wiki/Modifying-the-APK#configure-openid--oauth)
   * [Compilation and distribution](https://github.com/dhis2/dhis2-android-capture-app/wiki/Compiling-and-distributing)
 * [Development]()
-  * [Agreements]()
+  * [Agreements](https://github.com/dhis2/dhis2-android-capture-app/wiki/Agreements)
   * [Workflow](https://github.com/dhis2/dhis2-android-capture-app/wiki/Workflow)
 * [App Architecture](https://github.com/dhis2/dhis2-android-capture-app/wiki/App_Architecture)
   * [Usecase classes](https://github.com/dhis2/dhis2-android-capture-app/wiki/usecase_example)

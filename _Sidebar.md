@@ -8,6 +8,7 @@
 * [Development]()
   * [Agreements](https://github.com/dhis2/dhis2-android-capture-app/wiki/Agreements)
   * [Workflow](https://github.com/dhis2/dhis2-android-capture-app/wiki/Workflow)
+  * [Milestones](https://github.com/dhis2/dhis2-android-capture-app/wiki/Milestones)
 * [App Architecture](https://github.com/dhis2/dhis2-android-capture-app/wiki/App_Architecture)
   * [Usecase classes](https://github.com/dhis2/dhis2-android-capture-app/wiki/usecase_example)
   * [Dagger](https://github.com/dhis2/dhis2-android-capture-app/wiki/Dagger)

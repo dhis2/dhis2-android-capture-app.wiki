@@ -19,8 +19,9 @@ In this step, the owner has read and understand the issue checking that **Descri
 Once the issue scope is clear, complete the rest of panels.
 The **testing** panel are the steps that the developers and testers needs to follow in order to validate that the issue meets all the requirements:
 * Server url: Fill server, program and credentials information if the issue needs specific preconditions to be reproduced.
-* Test cases: Add spec
-
+* Test cases: Add specific steps to test the feature, keep in account corner and non straight cases.
+* Test cycles: This is an exercise to understand the implications of a development trying to add the [testing cycles](https://jira.dhis2.org/projects/ANDROAPP?selectedItem=com.thed.zephyr.je:zephyr-tests-page#test-cycles-tab) that the development might impact.
+* Possible side effects to take into account: 
 
 ## Pull request 
 * Add a github label to PR (unit test, bug etc…)

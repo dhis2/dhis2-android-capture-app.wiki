@@ -25,7 +25,11 @@ The **testing** panel are the steps that the developers and testers needs to fol
 
 ### In Review 
 **Pull request**
-* Before opening a PR we’ve agreed to run ktlint autoformatting.
+* Before opening a PR make sure that you:
+ * Cover all new and modified code with Unit texts even more if the code has any logic.
+ * Run ktlint autoformatting.
+ * Perform a self review of your code.
+ * Execute and test your own issue.
 * Every developer that opens a PR has the ownership for merging it and also checking that git submodules are not being broken. In addition to this, he should take care of the comments written in his PR and not forget about it, so that the PR is not dead waiting.
 * He should merge ONLY when all reviewers approved the PR, the PR has tests and CI gives green check (not your laptop/pc). A PR should never be merged with red CI.
 * If a reviewer suggests comments, the PR should also be reviewed after the owner made the changes.

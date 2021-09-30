@@ -23,9 +23,9 @@ The **testing** panel are the steps that the developers and testers needs to fol
 * Test cycles: This is an exercise to understand the implications of a development trying to add the [testing cycles](https://jira.dhis2.org/projects/ANDROAPP?selectedItem=com.thed.zephyr.je:zephyr-tests-page#test-cycles-tab) that the development might impact.
 * Possible side effects to take into account: 
 
-## Pull request 
-* Add a github label to PR (unit test, bug etc…)
-* Before opening a PR we’ve agreed to run klint autoformatting.
+### In Review 
+**Pull request**
+* Before opening a PR we’ve agreed to run ktlint autoformatting.
 * Every developer that opens a PR has the ownership for merging it and also checking that git submodules are not being broken. In addition to this, he should take care of the comments written in his PR and not forget about it, so that the PR is not dead waiting.
 * He should merge ONLY when all reviewers approved the PR, the PR has tests and CI gives green check (not your laptop/pc). A PR should never be merged with red CI.
 * If a reviewer suggests comments, the PR should also be reviewed after the owner made the changes.
@@ -33,7 +33,7 @@ The **testing** panel are the steps that the developers and testers needs to fol
 * For code reviews and responding comments please follow the guidelines
   * https://docs.google.com/presentation/d/10YDb-BEHcQQRbKV3mIAqIsH1MXKjxC8Rez31lqiZCEk/edit?usp=sharing
 
-## Code reviews
+**Code reviews**
 * Reviewer script will set external variables with the slack usernames of the reviewers. Then, the slack message will tag them.
 * APK train leaves on friday at 15:00, if an issue has not been merged by that time it will have to wait till next week.
 * By default the work context won’t be broken unless self-decided or by team consensus 

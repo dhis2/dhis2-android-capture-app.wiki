@@ -1,4 +1,3 @@
-# Milestones
 * Our work cadence is split in **4 weeks** cycles called milestones. 
 * The last week is to fix possible defects generated during the regression and stability issues.
 * The team will do a **milestone planning** meeting to add the estimated work scope based on a **prioritized backlog**.

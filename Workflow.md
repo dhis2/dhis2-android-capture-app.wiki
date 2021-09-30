@@ -1,33 +1,28 @@
-# Milestones
-* Our work cadence is split in **4 weeks** cycles called milestones. 
-* The last week is to fix possible defects generated during the regression and stability issues.
-* The team will do a **milestone planning** meeting to add the estimated work scope based on a **prioritized backlog**.
-* During the milestone, the team will be **pulling** tickets from the **TODO** column which is sorted by internal rank (priority).
-* All the **tasks** completed during the milestone will be merged into **develop**.
-* When a milestone finishes: 
-  * **Release candidate branch** will be created from **develop** freezing the code covered during this milestone.
-  * After created the release branch, the **version code** is increased in develop to the next internal version.
-* Release candidate branch starts a **testing regression** to validate the integration of all the tasks. 
-  * Any **defect** created by the tasks will be fixed over the release candidate branch.
-  * Any **other** issue found in the regression will be moved to the backlog in order to be prioritized.
-* Once the regression is finished, release branch will be merged into master and master into develop.
+## Jira
+* The splitting phase for user stories should happen in the backlog @Marta @Pablo @Jaime @Jose, ideally all related user story should be under an “epic” and in this phase of splitting we can start thinking things about testing in a higher level (do we need access to a bigger db in specific server to test this?, stress tests?) and work on enabling these things.
+If during analysis someone detects that a user story might be too big and can be splitted so that multiple devs can work in parallel, let the team know this.
+* Tickets should never have empty description or zero info about how to test them, think that another developer will test it, having notes, description, what have been “add/modify” in the code, adding info about corner cases etc.. will help a lot to identify bugs in earlier stages. This should be done in the analysis column.
+  * Analysis phase : Scheduled meeting with Quadram.
+* When someone is testing a ticket if a bug is found, we should add a flag to the jira ticket and comments explaining to the developer what has been * found. With the jira flag, it’s very easy to identify visually which tickets contain bugs.
+* Everytime a developer finishes a ticket that was in progress, instead of starting to develop another ticket. We should always look at the right side of the board, this means that the developer should help in the “In review” column. The tickets that are in “In review” are close to finishing the development cycle and therefore more likely to be included in the sprint/release, on top of this we’ll be avoiding bottleneck in the “In review” column.
+* After the “code review” of a ticket has finished, the next state is “testing”. Here the developer will test the ticket and later assign it to nancy. 
+* The user in charge of the testing phase must merge the PR if everything is fine and there is no conflicts. Otherwise, the dev that opened the PR should be noticed.
 
-# Releases
-Version codes: We have four numbers: **Mayor**, **Minor**, **Patch** and **Internal**: i.e. 2.4.0.2. The last number is only internal, not visible for published versions.
+## Jira Template for analysis
+WIP -> Link to templates
 
-To be documented: Mayor, minor.
+## Pull request 
+* Add a github label to PR (unit test, bug etc…)
+* Before opening a PR we’ve agreed to run klint autoformatting.
+* Every developer that opens a PR has the ownership for merging it and also checking that git submodules are not being broken. In addition to this, he should take care of the comments written in his PR and not forget about it, so that the PR is not dead waiting.
+* He should merge ONLY when all reviewers approved the PR, the PR has tests and CI gives green check (not your laptop/pc). A PR should never be merged with red CI.
+* If a reviewer suggests comments, the PR should also be reviewed after the owner made the changes.
+* If CI is broken when merging the PR, the dev who merge has to fix it (if he is the one who breaks it). It’s not an option to work with a red CI.
+* For code reviews and responding comments please follow the guidelines
+  * https://docs.google.com/presentation/d/10YDb-BEHcQQRbKV3mIAqIsH1MXKjxC8Rez31lqiZCEk/edit?usp=sharing
 
-## Patch versions
-* When a patch version is planned, the **last internal** release will become in the **next patch** version:
-* Update master version code from internal to patch: i.e. 2.4.0.2 will move to 2.4.1.
-* Update develop version code to the first internal of the new patch: i.e. 2.4.0.3 will become in 2.4.1.1
-* Start publishing process.
-
-## Internal releases
-* Every release candidate generated after a milestone will be considered at first as an internal release.
-* This release will follow all the release workflow, except the publishing process.
-
-## Hot fix
-* If there is the need to do a hot fix because of a critical issue, a hot fix branch will be created from master in order to fix this explicit issue.
-* Once the issue is finished, the hot fix release will merge with master and master into develop.
-* Start publishing process.
+## Code reviews
+* Reviewer script will set external variables with the slack usernames of the reviewers. Then, the slack message will tag them.
+* APK train leaves on friday at 15:00, if an issue has not been merged by that time it will have to wait till next week.
+* By default the work context won’t be broken unless self-decided or by team consensus 
+* On the days before the release the team can decide to be more or less strict with the above points

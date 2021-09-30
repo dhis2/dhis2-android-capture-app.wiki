@@ -9,7 +9,7 @@ If during analysis someone detects that a user story might be too big and can be
 * The user in charge of the testing phase must merge the PR if everything is fine and there is no conflicts. Otherwise, the dev that opened the PR should be noticed.
 
 ## Jira Template for analysis
-WIP -> Link to templates
+[Jira templates](https://docs.google.com/document/d/1uHIqe_XUlw1MoHiAw_mi6x5xbexgmA_MPplzSzjeG0Q/edit?usp=sharing)
 
 ## Board steps
 Planned - Analysis - Ready to start - Needs check - In progress - In review - Testing

@@ -11,6 +11,17 @@ If during analysis someone detects that a user story might be too big and can be
 ## Jira Template for analysis
 WIP -> Link to templates
 
+## Board steps
+Planned - Analysis - Ready to start - Needs check - In progress - In review - Testing
+
+### Analysis
+In this step, the owner has read and understand the issue checking that **Description**, **Requirements** and **Acceptance criteria** panels are clear enough. If not, try to complete it by gathering information asking to the reporter and researching in order to have a clear understanding of the scope and the expected result.
+Once the issue scope is clear, complete the rest of panels.
+The **testing** panel are the steps that the developers and testers needs to follow in order to validate that the issue meets all the requirements:
+* Server url: Fill server, program and credentials information if the issue needs specific preconditions to be reproduced.
+* Test cases: Add spec
+
+
 ## Pull request 
 * Add a github label to PR (unit test, bug etc…)
 * Before opening a PR we’ve agreed to run klint autoformatting.

@@ -3,14 +3,17 @@ During each of the release processes the release owner will be the touch point, 
 # Start Internal Release
 
 * Edit vName and branch variables in `release.info` in develop branch
+* Commit and push these changes.
 * Launch the **StartInternalRegression** in Bitrise
 
 This process will create a branch from the **develop** with the data read from the 'release.info' file
 
-# Start Release Release
+# Start Production Release
 
-* Edit vNAme and branch variables `release.info` in develop branch
-* Launch the **StartRegression** in Bitrise
+* Edit vNAme and branch variables `release.info` in develop branch.
+* Update develop branch with SDK release branch.
+* Commit and push these changes.
+* Launch the **StartRegression** job in Bitrise.
 
 This process will create a branch from the **develop** with the data read from the 'release.info' file
 

@@ -18,7 +18,7 @@ This process will create a branch from the **develop** with the data read from t
 This process will create a branch from the **develop** with the data read from the 'release.info' file
 
 * Update develop branch:
- * In dependecies.gradle edit vName to first patch of the next release (ie: if release is 2.5, develop will be 2.5.0.1)
+ * In dependecies.gradle edit vName to next internal number (ie: if release is 2.5, develop will be 2.5.0.1)
 
 # Start Hotfix Release
 

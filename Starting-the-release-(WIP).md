@@ -8,6 +8,9 @@ During each of the release processes the release owner will be the touch point, 
 
 This process will create a branch from the **develop** with the data read from the 'release.info' file
 
+* Update develop branch:
+ * In dependecies.gradle edit vName to next internal number (ie: if release is 2.5.1, develop will be 2.5.1.1)
+
 # Start Production Release
 
 * Edit vNAme and branch variables `release.info` in develop branch.

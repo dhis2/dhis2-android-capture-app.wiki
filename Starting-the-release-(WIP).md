@@ -8,8 +8,7 @@ During each of the release processes the release owner will be the touch point, 
 
 This process will create a branch from the **develop** with the data read from the 'release.info' file
 
-* Update develop branch:
- * In dependecies.gradle edit vName to next internal number (ie: if release is 2.5.1, develop will be 2.5.1.1)
+* In develop branch update dependecies.gradle vName to next internal number (ie: if release is 2.5.1, develop will be 2.5.1.1)
 
 # Start Production Release
 
@@ -20,8 +19,7 @@ This process will create a branch from the **develop** with the data read from t
 
 This process will create a branch from the **develop** with the data read from the 'release.info' file
 
-* Update develop branch:
- * In dependecies.gradle edit vName to next internal number (ie: if release is 2.5, develop will be 2.5.0.1)
+* In develop branch update dependecies.gradle vName to next internal number (ie: if release is 2.5, develop will be 2.5.0.1)
 
 # Start Hotfix Release
 

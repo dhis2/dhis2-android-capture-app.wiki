@@ -13,9 +13,9 @@ This process will create a branch from the **develop** with the data read from t
 # Start Production Release
 
 * In develop branch, edit `release.info` file with:
- * **vName** the production version.
- * **vBranch** the new release branch: 'release/version'.
- * **sdkVersion** the branch of the SDK for this release.
+  * **vName** the production version.
+  * **vBranch** the new release branch: 'release/version'.
+  * **sdkVersion** the branch of the SDK for this release.
 * Update develop branch with SDK release branch.
 * Commit and push these changes.
 * Launch the **StartRegression** job in Bitrise.

@@ -12,17 +12,17 @@ This process will create a branch from the **develop** with the data read from t
 
 # Start Production Release
 
-* In develop branch, edit `release.info` file with:
+* In **develop** branch, edit `release.info` file with:
   * **vName** the production version.
   * **vBranch** the new release branch: 'release/version'.
   * **sdkVersion** the branch of the SDK for this release.
-* Update develop branch with SDK release branch.
+* Update **develop** branch with SDK release branch.
 * Commit and push these changes.
 * Launch the **StartRegression** job in Bitrise.
 
 This process will create a branch from the **develop** with the data read from the 'release.info' file
 
-* In develop branch update dependecies.gradle vName to next internal number (ie: if release is 2.5, develop will be 2.5.0.1)
+* In develop branch update `dependecies.gradle` vName to next internal number (ie: if release is 2.5, develop will be 2.5.0.1)
 
 # Start Hotfix Release
 

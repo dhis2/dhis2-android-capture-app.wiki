@@ -7,7 +7,7 @@ During each of the release processes the release owner will be the touch point, 
   * **vBranch** the new release branch: 'release/version'.
 * Commit and push these changes.
 * Launch the **StartInternalRegression** in Bitrise.
-* In Bitrise workflow -> triggers, update the trigger for releases to release/version.
+* In Bitrise workflow -> triggers, update the trigger for **releases** to `release/version`.
 
 This process will create a branch from the **develop** with the data read from the 'release.info' file
 
@@ -22,7 +22,7 @@ This process will create a branch from the **develop** with the data read from t
 * Update **develop** branch with SDK release branch.
 * Commit and push these changes.
 * Launch the **StartRegression** job in Bitrise.
-* In Bitrise workflow -> triggers, update the trigger for releases to release/version.
+* In Bitrise workflow -> triggers, update the trigger for **releases** to `release/version`.
 
 This process will create a branch from the **develop** with the data read from the 'release.info' file
 
@@ -32,7 +32,7 @@ This process will create a branch from the **develop** with the data read from t
 
 * Edit vCode and branch variables `release.info` in develop branch
 * Launch the **StartHotfixRegression** in Bitrise.
-* In Bitrise workflow -> triggers, update the trigger for hotfix to hotfix/version.
+* In Bitrise workflow -> triggers, update the trigger for **hotfix** to `hotfix/version`.
 
 This process will create a branch from the **master** with the data read from the 'release.info' file
 

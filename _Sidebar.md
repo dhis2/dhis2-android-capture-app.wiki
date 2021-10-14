@@ -21,4 +21,5 @@
 * [Release process](https://github.com/dhis2/dhis2-android-capture-app/wiki/Release-Process)
   * [Starting the release](https://github.com/dhis2/dhis2-android-capture-app/wiki/Starting-the-release-(WIP))
   * [Finishing the release](https://github.com/dhis2/dhis2-android-capture-app/wiki/Finishing-the-release)
+* [Issue reporting](https://github.com/dhis2/dhis2-android-capture-app/wiki/Issue-reporting)
 * [Contributions](https://github.com/dhis2/dhis2-android-capture-app/wiki/Contributions)

@@ -14,4 +14,10 @@ You can execute builds locally using Bitrise CLI. The steps are:
 
 `bitrise init`
 
-5.After the init is done 
+5.After the init is finished. You should be able to run the workflow editor 
+
+`bitrise :workflow-editor`
+
+To run any workflow just type
+
+`sudo bitrise run <workflowNameHere> `

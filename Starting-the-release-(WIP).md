@@ -30,7 +30,7 @@ This process will create a branch from the **develop** with the data read from t
 
 # Start Hotfix Release
 (this description is in a WIP status)
-* Edit vCode and branch variables `release.info` in master branch
+* Edit vCode and branch variables `release.info` in develop branch
 * Launch the **StartHotfixRegression** in Bitrise.
 * In Bitrise workflow -> triggers, update the trigger for **hotfix** to `hotfix/version`.
 

@@ -29,8 +29,8 @@ This process will create a branch from the **develop** with the data read from t
 * In develop branch, update `dependecies.gradle` **vName** to next internal number (ie: if release is 2.5, develop will be 2.5.0.1)
 
 # Start Hotfix Release
-
-* Edit vCode and branch variables `release.info` in develop branch
+(this description is in a WIP status)
+* Edit vCode and branch variables `release.info` in master branch
 * Launch the **StartHotfixRegression** in Bitrise.
 * In Bitrise workflow -> triggers, update the trigger for **hotfix** to `hotfix/version`.
 

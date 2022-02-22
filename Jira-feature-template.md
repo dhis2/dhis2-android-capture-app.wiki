@@ -29,6 +29,7 @@ This ticket requires pixel perfect by Marcos?
 ||Credentials|username/pass|
 
 *Tests cases :*
+Check all Acceptance Criteria are meet.
 
 *Possible side effects to take into account: *
 

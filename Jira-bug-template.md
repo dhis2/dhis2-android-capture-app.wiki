@@ -47,6 +47,7 @@ Server where the issue can be reproduced. Consider sending credentials in privat
 ||Credentials|username/pass|
 
 *Tests cases :*
+Check all Acceptance Criteria are meet.
 
 *Possible side effects to take into account: *
 

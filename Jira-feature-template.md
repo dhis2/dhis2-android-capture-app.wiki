@@ -4,23 +4,23 @@ The user should be able to filter with what is assigned to her/him.
 {panel}
 
 {panel:title= Requirements}
+Using BDD define acceptance criteria. Functional tests will be defined by this panel
+
+*Given*
+*When*
+*Then*
+
 Describe the functionality requirements in details 
-A) In screen X the app should this 
-B) When doing this, It should do that 
-C) Additional information
 Does this functionality depend on server configuration?
 {panel}
 
-{panel:title= Acceptance Criteria}
-Using BDD define acceptance criteria. Functional tests will be defined by this panel
-{panel}
 
-{panel:title= Develop}
-Add development information
+{panel:title= Pull request}
+Add link to PR
 {panel}
 
 {panel:title= Design review}
-This ticket requires pixel perfect by Marcos?
+This ticket requires pixel perfect by Marcos?(/)(x)
 {panel}
 
 {panel:title=Test}

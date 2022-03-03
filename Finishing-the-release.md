@@ -15,9 +15,16 @@
   * Editors: Project - Android App for DHIS2.
 * Once is saved, you will see the filter id in the url.
 ***
+## Github release notes for Patch versions
+Run **Bitrise** job **GenerateGitHubNotesOnlyPatch**
+To run the job, needs to add jira filter id as a environment variable:
+* On Bitrise, start a build.
+* Branch: release branch.
+* Workflow: GenerateGitHubNotesOnlyPatch.
+* Advanced -> Custom Environment Variables: Key = FILTER_ID, value = (The id of the previously created filter). Then add the variable.
+* Start build.
 
 ## Github release for Release versions
-When generating release notes for bugfixing version you need to execute the python script generateReleaseNotes.py, but before you need to export JIRA_AUTH and FILTER_ID.  
 
 For a feature release you will need to do it manually. Contact @marta / @jose for this.
 
@@ -74,15 +81,6 @@ Please create a [Jira](https://jira.dhis2.org/secure/Dashboard.jspa) Issue if yo
 ```
 
 Update _new features_ link and _bug fixes link_ with the ones that appears at the bottom of the [release document](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)
-
-## Github release notes for Patch versions
-Run **Bitrise** job **GenerateGitHubNotesOnlyPatch**
-To run the job, needs to add jira filter id as a environment variable:
-* On Bitrise, start a build.
-* Branch: release branch.
-* Workflow: GenerateGitHubNotesOnlyPatch.
-* Advanced -> Custom Environment Variables: Key = FILTER_ID, value = (The id of the previously created filter). Then add the variable.
-* Start build.
 ***
 
 ## Google Play release notes

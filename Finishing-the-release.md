@@ -15,7 +15,7 @@
   * Editors: Project - Android App for DHIS2.
 * Once is saved, you will see the filter id in the url.
 ***
-## Github release notes for Patch versions
+## Github notes for Patch versions
 Run **Bitrise** job **GenerateGitHubNotesOnlyPatch**
 To run the job, needs to add jira filter id as a environment variable:
 * On Bitrise, start a build.
@@ -24,7 +24,7 @@ To run the job, needs to add jira filter id as a environment variable:
 * Advanced -> Custom Environment Variables: Key = FILTER_ID, value = (The id of the previously created filter). Then add the variable.
 * Start build.
 
-## Github release for Release versions
+## Github notes for Release versions
 
 For a feature release you will need to do it manually. Contact @marta / @jose for this.
 

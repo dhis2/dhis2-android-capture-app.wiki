@@ -6,8 +6,17 @@
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
 
 ***
+## Create Jira Filter
+* In Jira go to Issues -> Search for issues.
+* Filter by _fix version_ and _Android App project_.
+* Create the filter by pressing _Save as_ button and adding a name (ie: Patch 2.5.2).
+* Once is created, go to details -> Edit permissions:
+  * Add viewers: Anyone on the web.
+  * Editors: Project - Android App for DHIS2.
+* Once is saved, you will see the filter id in the url.
 
 ## Github release notes
+### For Release versions
 When generating release notes for bugfixing version you need to execute the python script generateReleaseNotes.py, but before you need to export JIRA_AUTH and FILTER_ID.  
 
 For a feature release you will need to do it manually. Contact @marta / @jose for this.
@@ -65,6 +74,8 @@ Please create a [Jira](https://jira.dhis2.org/secure/Dashboard.jspa) Issue if yo
 ```
 
 Update _new features_ link and _bug fixes link_ with the ones that appears at the bottom of the [release document](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)
+### For Patch versions
+Run Bitrise job GenerateGitHubNotes
 
 ***
 

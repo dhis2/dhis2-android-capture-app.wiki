@@ -74,8 +74,15 @@ Please create a [Jira](https://jira.dhis2.org/secure/Dashboard.jspa) Issue if yo
 ```
 
 Update _new features_ link and _bug fixes link_ with the ones that appears at the bottom of the [release document](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)
+
 ### For Patch versions
-Run Bitrise job GenerateGitHubNotesOnlyPatch
+Run **Bitrise** job **GenerateGitHubNotesOnlyPatch**
+To run the job, needs to add jira filter id as a environment variable:
+* On Bitrise, start a build.
+* Branch: release branch.
+* Workflow: GenerateGitHubNotesOnlyPatch.
+* Advanced -> Custom Environment Variables: Key = FILTER_ID, value = (The id of the previously created filter). Then add the variable.
+* Start build.
 
 ***
 

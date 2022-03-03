@@ -125,13 +125,10 @@ If jobs fails means that one of the destination branches has conflicts with the 
 **Note**: Please keep in mind that after the merge to develop is done, you will need to update the SDK module and point to develop branch. Also, you will need to increase in release.info vName to the next milestone.
 ***
 
-## Publish
-Run **PlaystoreAndGithubDeployment** job from Bitrise, be aware job **must run with master** branch as parameter.
-**NOTE:** Currently the PlaystoreAndGithubDeployment job fails when publishing to Google Play. It is needed to run the job **DeployToGooglePlay**. A jira ticket has been open to fix this issue ([ANDROAPP-4095](https://jira.dhis2.org/browse/ANDROAPP-4095)).
+## Publishing
 
-Once the job finishes perform the following checks:
-* In Google Play developer console, check that uploaded APK is in alpha track.
-* In Github, check that there is a draft release for the version.
+* Run **DeployToPlayStore** job on Bitrise, check In Google Play developer console that uploaded APK is in alpha track.
+* Run **GithubDeployment** job on Bitrise, check that there is a draft release for the version.
 
 Once we have **confirmation** to perform the release:
 * In Google Play developer console, move APK to production track.

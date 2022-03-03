@@ -75,7 +75,7 @@ Please create a [Jira](https://jira.dhis2.org/secure/Dashboard.jspa) Issue if yo
 
 Update _new features_ link and _bug fixes link_ with the ones that appears at the bottom of the [release document](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)
 ### For Patch versions
-Run Bitrise job GenerateGitHubNotes
+Run Bitrise job GenerateGitHubNotesOnlyPatch
 
 ***
 

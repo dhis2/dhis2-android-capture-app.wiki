@@ -4,8 +4,8 @@
   * Update SDK: libraries -> dhis2sdk to SDK release version.
   * Check Rule-engine: libraries -> ruleEngine to rule engine release version.
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
-
 ***
+
 ## Create Jira Filter
 * In Jira go to Issues -> Search for issues.
 * Filter by _fix version_ and _Android App project_.
@@ -14,9 +14,10 @@
   * Add viewers: Anyone on the web.
   * Editors: Project - Android App for DHIS2.
 * Once is saved, you will see the filter id in the url.
+***
 
 ## Github release notes
-### For Release versions
+## For Release versions
 When generating release notes for bugfixing version you need to execute the python script generateReleaseNotes.py, but before you need to export JIRA_AUTH and FILTER_ID.  
 
 For a feature release you will need to do it manually. Contact @marta / @jose for this.
@@ -75,7 +76,7 @@ Please create a [Jira](https://jira.dhis2.org/secure/Dashboard.jspa) Issue if yo
 
 Update _new features_ link and _bug fixes link_ with the ones that appears at the bottom of the [release document](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)
 
-### For Patch versions
+## For Patch versions
 Run **Bitrise** job **GenerateGitHubNotesOnlyPatch**
 To run the job, needs to add jira filter id as a environment variable:
 * On Bitrise, start a build.
@@ -83,7 +84,6 @@ To run the job, needs to add jira filter id as a environment variable:
 * Workflow: GenerateGitHubNotesOnlyPatch.
 * Advanced -> Custom Environment Variables: Key = FILTER_ID, value = (The id of the previously created filter). Then add the variable.
 * Start build.
-
 ***
 
 ## Google Play release notes
@@ -115,6 +115,7 @@ You can find all the details on Jira and Github.
 ```
 
 Paste this content in Project `root>whatsnew>whatsnew-en-US`
+***
 
 ## Committing changes
 Commit all these changes in release branch with the message: `build: xx.xx release`
@@ -125,6 +126,7 @@ After committing changes, C.I will run, once it's passed, proceed to **merge rel
 If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
 
 **Note**: Please keep in mind that after the merge to develop is done, you will need to update the SDK module and point to develop branch. Also, you will need to increase in release.info vName to the next milestone.
+***
 
 ## Publish
 Run **PlaystoreAndGithubDeployment** job from Bitrise, be aware job **must run with master** branch as parameter.

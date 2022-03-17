@@ -33,3 +33,6 @@ https://docs.google.com/document/d/1NOFXq6H963Himop1rXluyqOOyCwIH0rbZux5yT3cyhg/
 * All new development should have its own unit tests.
 * If the unit test class does not exist, the developer will carry out any refactor needed to create and initialize any test for the desired class.
 * Code reviewers should watch over any missing unit tests before approving a pull request.
+
+## Jira Flow
+* We agree that when a Jira issue is moved to "Needs Check" column and important changes to the code were made to fix it. The developer that made the change will re-request code review in the original Pull Request that was made.

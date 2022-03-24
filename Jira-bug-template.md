@@ -20,7 +20,7 @@ STEP 1
 STEP 2
 {panel}
 
-{panel:title=Expected behaviour}
+{panel:title=Expected behavior}
 Overview of the problem
 {panel}
 

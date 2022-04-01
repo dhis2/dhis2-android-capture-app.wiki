@@ -2,15 +2,13 @@ During each of the release processes the release owner will be the touch point, 
 
 # Start Internal Release
 
+This process will create a branch from the **develop** with the data read from the 'release.info' file
 * In **develop** branch, edit `release.info` file with:
   * **vName** the internal version.
   * **vBranch** the new release branch: 'release/version'.
 * Commit and push these changes.
 * Launch the **StartInternalRegression** in Bitrise.
 * In Bitrise workflow -> triggers, update the trigger for **releases** to `release/version`.
-
-This process will create a branch from the **develop** with the data read from the 'release.info' file
-
 * In develop branch update dependencies.gradle vName to next internal number (ie: if release is 2.5.1, develop will be 2.5.1.1)
 
 # Start Production Release

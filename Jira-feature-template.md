@@ -4,6 +4,9 @@ The user should be able to filter with what is assigned to her/him.
 {panel}
 
 {panel:title= Requirements}
+(/) (x) Needs design review.
+(/) (x) AC needs to be added to be included in the flows.
+
 Using BDD define acceptance criteria. Functional tests will be defined by this panel
 
 *Given*
@@ -17,10 +20,6 @@ Does this functionality depend on server configuration?
 
 {panel:title= Pull request}
 Add link to PR
-{panel}
-
-{panel:title= Design review}
-This ticket requires pixel perfect by Marcos?(/)(x)
 {panel}
 
 {panel:title=Test}

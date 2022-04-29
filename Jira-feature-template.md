@@ -4,6 +4,7 @@ The user should be able to filter with what is assigned to her/him.
 {panel}
 
 {panel:title= Requirements}
+(/) (x) Needs landscape review.
 (/) (x) Needs design review.
 (/) (x) AC needs to be added to be included in the flows.
 

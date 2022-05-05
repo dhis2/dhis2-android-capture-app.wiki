@@ -4,6 +4,10 @@
   * Update SDK: libraries -> dhis2sdk to SDK release version.
   * Check Rule-engine: libraries -> ruleEngine to rule engine release version.
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
+
+### Check release for Master LEGACY branch:
+* TODO: Review DeployToPlaystore and GithubDeployment jobs. now only working for master branch
+- wip
 ***
 
 ## Create Jira Filter

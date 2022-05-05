@@ -37,8 +37,7 @@ For a feature release you will need to do it manually. Contact @marta / @jose fo
 In `root>RELEASE.md` modify using the following template:
 ```
 [TITLE]
-<table> 
-<tbody> 
+<table>
 <tr> 
 <td> 
 <img src="https://s3-eu-west-1.amazonaws.com/content.dhis2.org/dhis2-android/android-chrome-384x384.png" width="800"> 
@@ -48,11 +47,10 @@ In `root>RELEASE.md` modify using the following template:
 </td>
 </tr> 
 <tr> 
-<td colspan="2" bgcolor="white"> 
+<td colspan="2" bgcolor="white">
 [CONTENT]
-</td> 
-</tr> 
-</tbody> 
+</td>
+</tr>
 </table>
 ```
 

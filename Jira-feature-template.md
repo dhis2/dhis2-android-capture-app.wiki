@@ -18,9 +18,16 @@ Describe the functionality requirements in details
 Does this functionality depend on server configuration?
 {panel}
 
+{panel:title= Design}
+Add design specifications.
+{panel}
+
+{panel:title= Develop}
+Add develop specifications.
+{panel}
 
 {panel:title= Pull request}
-Add link to PR
+Add link to PR.
 {panel}
 
 {panel:title=Test}

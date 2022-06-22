@@ -3,7 +3,7 @@ For Dhis2 Jenkins, Cloud init images are used. It's a cloud instance initializat
 
 If you would like to work with cloud init locally, the basic requirement is to have an Ubuntu or any other similar Linux distribution installed on your machine.
 
-The first thing is to install LXD (https://linuxcontainers.org/lxd/), to do so just type:
+The first step is to install LXD (https://linuxcontainers.org/lxd/), to do so just type:
 
 `sudo snap install lxd`
 

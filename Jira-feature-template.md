@@ -26,10 +26,6 @@ Add design specifications.
 Add develop specifications.
 {panel}
 
-{panel:title= Pull request|titleBGColor=#8cd3ff|titleColor=#FFFFFF}
-Add link to PR.
-{panel}
-
 {panel:title=Test|titleBGColor=#8cd3ff|titleColor=#FFFFFF}
 ||Server|serverUrl|
 ||Program|programName/programStage|

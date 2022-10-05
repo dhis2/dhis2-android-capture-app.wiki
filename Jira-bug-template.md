@@ -1,3 +1,4 @@
+```text
 # Bug type
 Remove whatever does not apply from the following bug types:
 
@@ -50,3 +51,4 @@ Server where the issue can be reproduced. Consider sending credentials in privat
 - Check all Acceptance Criteria are meet.
 
 - Possible side effects to take into account.
+```

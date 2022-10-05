@@ -8,6 +8,7 @@
 * [Development]()
   * [Agreements](https://github.com/dhis2/dhis2-android-capture-app/wiki/Agreements)
   * [Workflow](https://github.com/dhis2/dhis2-android-capture-app/wiki/Workflow)
+  * [Refinements](https://github.com/dhis2/dhis2-android-capture-app/wiki/Refinements)
   * [Milestones](https://github.com/dhis2/dhis2-android-capture-app/wiki/Milestones)
   * [Releases](https://github.com/dhis2/dhis2-android-capture-app/wiki/Releases)
   * [Bitrise](https://github.com/dhis2/dhis2-android-capture-app/wiki/Running-Bitrise-locally)

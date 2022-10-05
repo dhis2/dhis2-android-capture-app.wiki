@@ -1,42 +1,42 @@
 ```text
-{panel:title= Description|titleBGColor=#8cd3ff|titleColor=#FFFFFF}
-The user should be able to filter with what is assigned to her/him.
-{panel}
+# Description
+Explain what the issue is about.
 
-{panel:title= Requirements|titleBGColor=#8cd3ff|titleColor=#FFFFFF}
+# Requirements
 (/) (x) Needs landscape review.
 (/) (x) Needs design review.
-(/) (x) AC needs to be added to be included in the flows.
-
-Using BDD define acceptance criteria. Functional tests will be defined by this panel
-
-*Given*
-*When*
-*Then*
-
 Describe the functionality requirements in details 
 Does this functionality depend on server configuration?
+
+# Acceptance Criteria
+Using **Behaviour Driven Development** define the Acceptance criteria.
+
+**Given**
+**When**
+**Then**
+
 {panel}
 
-{panel:title= Design|titleBGColor=#8cd3ff|titleColor=#FFFFFF}
-Add design specifications.
-{panel}
+# Design
+Please, add design specifications.
 
-{panel:title= Develop|titleBGColor=#8cd3ff|titleColor=#FFFFFF}
-Add develop specifications.
-{panel}
+# Develop
+Please, add develop specifications.
 
-{panel:title=Test|titleBGColor=#8cd3ff|titleColor=#FFFFFF}
-||Server|serverUrl|
-||Program|programName/programStage|
-||Credentials|username/pass|
+# Test
 
-*Tests cases :*
-Check all Acceptance Criteria are meet.
+## Environment
+Server where the issue can be reproduced. Consider sending credentials in private message if required:
 
-*Possible side effects to take into account: *
+| Server 	  |      Server URL      	  |
+|-------------|--------------------------:|
+| Program 	  |  programName/programStage |
+| Credentials |    username/pass   		  |
 
-*Testing cycles:*
-{panel}
+## Tests cases
+- Check all Acceptance Criteria are meet.
+
+- Possible side effects to take into account.
+
 
 ```

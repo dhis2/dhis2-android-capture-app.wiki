@@ -51,4 +51,7 @@ Server where the issue can be reproduced. Consider sending credentials in privat
 - Check all Acceptance Criteria are meet.
 
 - Possible side effects to take into account.
+
+- [Test case guide](https://docs.google.com/document/d/1dj_9tWmPN_grB49Ger1hoc2ZjbZEzTIKbhqEt8HrKnA/edit?usp=sharing)
+
 ```

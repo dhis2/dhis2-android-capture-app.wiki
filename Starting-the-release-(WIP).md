@@ -22,3 +22,11 @@ When need to create a hotfix (not patch version) from the last release.
 
 This process will create a branch from the **master** with the data read from the 'release.info' file
 
+# Upload Beta App to Google Play:
+* Ask SDK to generate a SNAPSHOT version.
+* In root project buildSystem>dependencies.gradle check:
+  * Update SDK: libraries -> dhis2sdk to SDK SNAPSHOT version.
+  * Check Rule-engine: libraries -> ruleEngine to rule engine release version.
+* In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
+* In Bitrise, launch **DeployToPlayStore** job
+

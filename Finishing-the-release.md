@@ -1,5 +1,4 @@
 ## Check release branch is updated with:
-* master branch targets SDK master branch.
 * In root project buildSystem>dependencies.gradle check:
   * Update SDK: libraries -> dhis2sdk to SDK release version.
   * Check Rule-engine: libraries -> ruleEngine to rule engine release version.

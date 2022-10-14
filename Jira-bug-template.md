@@ -5,7 +5,7 @@
 Remove whatever does not apply from the following bug types:
 
  - [ ] **Legacy**:  
-_This bug is also present in older versions of the app. Do not forget to add all versions in the “Affected version” Jira ticket field.
+_This bug is also present in older versions of the app. Do not forget to add all versions in the “Affected version” Jira ticket field._
 
  - [ ] **Corner case**:  
 _This bug only happens given a certain scenario/configuration which is not the default/most common use case._

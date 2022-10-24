@@ -10,7 +10,7 @@
 ***
 
 ## Create Jira Filter
-* In Jira go to Issues -> Search for issues.
+* In Jira go to Filter -> Advance Issue Search.
 * Filter by _fix version_ and _Android App project_.
 * Create the filter by pressing _Save as_ button and adding a name (ie: Patch 2.5.2).
 * Once is created, go to details -> Edit permissions:

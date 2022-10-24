@@ -4,8 +4,8 @@
   * Check Rule-engine: libraries -> ruleEngine to rule engine release version.
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
 
-### Check release for Master LEGACY branch:
-* TODO: Review DeployToPlaystore and GithubDeployment jobs. now only working for master branch
+### Check release for Main LEGACY branch:
+* TODO: Review DeployToPlaystore and GithubDeployment jobs. now only working for main branch
 - wip
 ***
 
@@ -120,8 +120,8 @@ Paste this content in Project `root>whatsnew>whatsnew-en-US`
 ## Committing changes
 Commit all these changes in release branch with the message: `build: xx.xx release`
 
-## Merge to master
-After committing changes, C.I will run, once it's passed, proceed to **merge release branch** into **master** and **develop**. For this task, launch manually **EndRegression** Job from Bitrise with the release branch as parameter.
+## Merge to main
+After committing changes, C.I will run, once it's passed, proceed to **merge release branch** into **main** and **develop**. For this task, launch manually **EndRegression** Job from Bitrise with the release branch as parameter.
 
 If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
 

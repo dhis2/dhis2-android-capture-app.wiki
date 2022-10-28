@@ -136,6 +136,7 @@ If jobs fails means that one of the destination branches has conflicts with the 
 Once we have **confirmation** to perform the release:
 * In Google Play developer console, move APK to production track.
 * In Github, publish the draft.
+* In Jira, inisde Android App project -> Releases: Select the current release and release it!.
 
 ## Monitoring
 Once the release is live, is time to check that everything is working as expected:

@@ -15,8 +15,6 @@ Using **Behaviour Driven Development** define the Acceptance criteria.
 **When**
 **Then**
 
-{panel}
-
 **Design**
 Please, add design specifications.
 

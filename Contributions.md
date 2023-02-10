@@ -1,5 +1,5 @@
 # Open an issue
-Open a Jira issue in Android app for DHIS2 project.
+Open a Jira issue in [Android app for DHIS2 project](https://dhis2.atlassian.net/jira/software/c/projects/ANDROAPP/boards/118).
 
 # Open a pull request
 * Fork the repository. Pull changes from the upstream periodically in order to stay up to date when you submit a pull request.

@@ -1,15 +1,15 @@
-## Check release branch is updated with:
+# Check release branch is updated with:
 * In root project buildSystem>dependencies.gradle check:
   * Update SDK: libraries -> dhis2sdk to SDK release version.
   * Check Rule-engine: libraries -> ruleEngine to rule engine release version.
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
 
-### Check release for Main LEGACY branch:
+## Check release for Main LEGACY branch:
 * TODO: Review DeployToPlaystore and GithubDeployment jobs. now only working for main branch
 - wip
 ***
 
-## Create Jira Filter
+# Create Jira Filter
 * In Jira go to Filter -> Advance Issue Search.
 * Filter by _fix version_ and _Android App project_.
 * Create the filter by pressing _Save as_ button and adding a name (ie: Patch 2.5.2).
@@ -18,7 +18,9 @@
   * Editors: Project - Android App for DHIS2.
 * Once is saved, you will see the filter id in the url.
 ***
-## Github notes for Patch versions
+
+# Github notes 
+## For patch versions
 Run **Bitrise** job **GenerateGitHubNotesOnlyPatch**
 To run the job, needs to add jira filter id as a environment variable:
 * On Bitrise, start a build.
@@ -29,7 +31,7 @@ To run the job, needs to add jira filter id as a environment variable:
 
 **NOTE:** Needs to add manually release info panel, please, modify the script _generateReleaseNotes.py_ to add it automatically
 
-## Github notes for Release versions
+## For release versions
 
 For a feature release you will need to do it manually. Contact @marta / @jose for this.
 
@@ -86,7 +88,7 @@ Please create a [Jira](https://dhis2.atlassian.net/secure/Dashboard.jspa) Issue 
 Update _new features_ link and _bug fixes link_ with the ones that appears at the bottom of the [release document](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)
 ***
 
-## Google Play release notes
+# Google Play release notes
 **Important** Google Play has a 500 character limitation so we have to summarise main features from release documents.
 Notes example for "feature releases":
 
@@ -117,10 +119,10 @@ You can find all the details on Jira and Github.
 Paste this content in Project `root>whatsnew>whatsnew-en-US`
 ***
 
-## Committing changes
+# Committing changes
 Commit all these changes in release branch with the message: `build: xx.xx release`
 
-## Merge to main
+# Merge to main
 After committing changes, C.I will run, once it's passed, proceed to **merge release branch** into **main** and **develop**. For this task, launch manually **EndRegression** Job from Bitrise with the release branch as parameter.
 
 If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
@@ -128,7 +130,7 @@ If jobs fails means that one of the destination branches has conflicts with the 
 **Note**: Please keep in mind that after the merge to develop is done, you will need to update the SDK module and point to develop branch. Also, you will need to increase in release.info vName to the next milestone.
 ***
 
-## Publishing
+# Publishing
 
 * Run **DeployToPlayStore** job on Bitrise, check In Google Play developer console that uploaded APK is in alpha track.
 * Run **GithubDeployment** job on Bitrise, check that there is a draft release for the version.
@@ -138,7 +140,7 @@ Once we have **confirmation** to perform the release:
 * In Github, publish the draft.
 * In Jira, inisde Android App project -> Releases: Select the current release and release it!.
 
-## Monitoring
+# Monitoring
 Once the release is live, is time to check that everything is working as expected:
 * Check Sentry releases section to see the crash free rate, it shouldn't decrease.
 * Check Sentry issues section for new issues or existing happening again.

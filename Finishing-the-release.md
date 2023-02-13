@@ -14,7 +14,7 @@
 * Filter by _fix version_ and _Android App project_.
 * Create the filter by pressing _Save as_ button and adding a name (ie: Patch 2.5.2).
 * Once is created, go to details -> Edit permissions:
-  * Add viewers: Anyone on the web.
+  * Viewers: Group - Jira software users.
   * Editors: Project - Android App for DHIS2.
 * Once is saved, you will see the filter id in the url.
 ***

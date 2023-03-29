@@ -9,7 +9,6 @@ This process will create a branch from the **develop** with the data read from t
 * Update **develop** branch with SDK release branch.
 * Commit and push these changes with message: **[RELEASE/XX.X] Starting Release**.
 * Launch the **StartRegression** job in Bitrise.
-* In Bitrise workflow -> triggers, update the trigger for **releases** to `release/version`.
 
 
 # Start Hotfix Release

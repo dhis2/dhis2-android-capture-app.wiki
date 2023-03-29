@@ -10,8 +10,8 @@ This process will create a branch from the **develop** with the data read from t
 * Update **develop** branch with SDK release branch.
 * Commit and push these changes with message: **[RELEASE/XX.X] Starting Release**.
 * Launch the **StartRegression** job in Bitrise.
-* In **develop** branch, edit 'dependencies.gradle' version name to next version plus -Dev suffix (ie: 2.8.1-DEV). Commit and push changes
-
+* In Bitrise, launch **DeployToPlayStore** job with release branch as parameter.
+* In **develop** branch, edit 'dependencies.gradle' version name to next version plus -Dev suffix (ie: 2.8.1-DEV). Commit and push changes.
 
 # Start Hotfix Release
 (WIP)
@@ -20,7 +20,4 @@ When need to create a hotfix (not patch version) from the last release.
 * Launch the **StartHotfixRegression** in Bitrise.
 
 This process will create a branch from the **master** with the data read from the 'release.info' file
-
-# Upload Beta App to Google Play:
-* In Bitrise, launch **DeployToPlayStore** job
 

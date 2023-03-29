@@ -124,6 +124,7 @@ Commit all these changes in release branch with the message: `build: xx.xx relea
 
 # Merge to main
 After committing changes, C.I will run, once it's passed, proceed to **merge release branch** into **main** and **develop**. For this task, launch manually **EndRegression** Job from Bitrise with the release branch as parameter.
+**NOTE**: update **EndRegression** job to increment one vCode before merging release branch. this is due to the current version code is in playstore for beta testing.
 
 If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
 

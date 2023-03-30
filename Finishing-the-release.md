@@ -128,6 +128,8 @@ After committing changes, C.I will run, once it's passed, proceed to **merge rel
 
 If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
 
+In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `develop` branch instead of `release/xx`.
+
 **Note**: Please keep in mind that after the merge to develop is done, you will need to update the SDK module and point to develop branch. Also, you will need to increase in release.info vName to the next milestone.
 ***
 

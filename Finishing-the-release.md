@@ -33,7 +33,7 @@ To run the job, needs to add jira filter id as a environment variable:
 
 ## For release versions
 
-For a feature release you will need to do it manually. Contact @marta / @jose for this.
+For a feature release you will need to do it manually. Contact @marta / @jose for this. Take the release notes from [Android releases repository](https://github.com/dhis2/dhis2-releases/tree/master/android-releases)
 
 In `root>RELEASE.md` modify using the following template:
 ```
@@ -89,7 +89,7 @@ Update _new features_ link and _bug fixes link_ with the ones that appears at th
 ***
 
 # Google Play release notes
-**Important** Google Play has a 500 character limitation so we have to summarise main features from release documents.
+**Important** Google Play has a 500 character limitation so we have to summarize main features from release documents.
 Notes example for "feature releases":
 
 ``` 

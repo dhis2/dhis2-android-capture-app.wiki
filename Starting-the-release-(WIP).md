@@ -15,10 +15,10 @@ This process will create a branch from the **develop** with the data read from t
 * In **develop** branch, edit 'dependencies.gradle' version name to next version plus -Dev suffix (ie: 2.8.1-DEV). Commit and push changes.
 
 # Start Hotfix Release
-(WIP)
-When need to create a hotfix (not patch version) from the last release.
-* Edit vCode and branch variables `release.info` in develop branch
-* Launch the **StartHotfixRegression** in Bitrise.
+When need to create a hotfix (not patch version) from the last release (master), follow these steps:
+* Launch the **StartHotfixRelease** in Bitrise with the following configuration:
+  * Branch: master (I think this parameter is not used).
+  * Add a custom environment variable in "advanced -> Custom Environment Variables" with the **key:** RELEASE_NAME and **value:** the hotfix version (ie: 2.8.1.1).
 
-This process will create a branch from the **master** with the data read from the 'release.info' file
+This process will create a branch from **master**.
 

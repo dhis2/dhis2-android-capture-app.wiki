@@ -9,7 +9,7 @@ This process will create a branch from the **develop**
 * Launch the **StartRegression** job in Bitrise.
 * In Bitrise, launch **DeployToPlayStore** job with release branch as parameter.
 * In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `release/xx` branch instead of `develop`.
-* In **develop** branch, edit 'libs.versions.toml' vName to the next version plus -Dev suffix (ie: 2.9-DEV). Commit and push changes.
+* In **develop** branch, edit `libs.versions.toml` vName to the next version plus -Dev suffix (ie: 2.9-DEV). Commit and push changes.
 
 # Start Hotfix Release
 When need to create a hotfix (not patch version) from the last release (master), follow these steps:

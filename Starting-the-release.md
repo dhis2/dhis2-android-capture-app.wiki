@@ -1,13 +1,11 @@
 During each of the release processes the release owner will be the touch point, has to be aware of possible SDK updates, new bugs etc...
 
 # Starting the Release
-This process will create a branch from the **develop** with the data read from the 'release.info' file
+This process will create a branch from the **develop**
 
-* In **develop** branch, edit `release.info` file with:
-  * **vName** the production version.
-  * **vBranch** the new release branch: 'release/version'.
-* Update **develop** branch with SDK release branch.
-* Commit and push these changes with message: **[RELEASE/XX.X] Starting Release**.
+* In **develop** branch, make sure that `gradle/libs.versions.toml` file:
+  * **vName** is the production version.
+* Commit and push any require change with the message: **[RELEASE/XX.X] Starting Release**.
 * Launch the **StartRegression** job in Bitrise.
 * In Bitrise, launch **DeployToPlayStore** job with release branch as parameter.
 * In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `release/xx` branch instead of `develop`.

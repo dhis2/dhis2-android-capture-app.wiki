@@ -11,8 +11,6 @@ Both SDK and Rule engine are consumed by the app as dependencies in the **build.
 
 `implementation "org.hisp.dhis.rules:rule-engine:<rule_engine_version>"`
 
-Moreover, you could also find them added as modules in the app project to facilitate development, but should not be used in production deployments.
-
 For a deeper look at the SDK or the Rule Engine, refer to their own repositories.
 
 ## App folder structure

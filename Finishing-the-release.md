@@ -20,15 +20,10 @@
 
 # Github notes 
 ## For patch versions
-Run **Bitrise** job **GenerateGitHubNotesOnlyPatch**
-To run the job, needs to add jira filter id as a environment variable:
-* On Bitrise, start a build.
-* Branch: release branch.
-* Workflow: GenerateGitHubNotesOnlyPatch.
-* Advanced -> Custom Environment Variables: Key = FILTER_ID, value = (The id of the previously created filter). Then click on add the variable.
-* Start build.
+Run **Github Actions** job **Generate Notes** with:
+* _Use workflow from_: the release branch.
+* _Jira filter id_: The id of the previous created filter.
 
-**NOTE:** Needs to add manually release info panel, please, modify the script _generateReleaseNotes.py_ to add it automatically
 
 ## For release versions
 

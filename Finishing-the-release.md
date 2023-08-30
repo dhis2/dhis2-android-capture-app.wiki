@@ -1,17 +1,16 @@
 # Check release branch is updated with:
-* In root project buildSystem>dependencies.gradle check:
-  * Update SDK: libraries -> dhis2sdk to SDK release version.
-  * Check Rule-engine: libraries -> ruleEngine to rule engine release version.
-* In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions.
+* In root project `gradle/libs.versions.toml` check:
+  * Update SDK dependency _dhis2sdk_ to the **SDK release version**.
 
-## Check release for Main LEGACY branch:
-* TODO: Review DeployToPlaystore and GithubDeployment jobs. now only working for main branch
-- wip
-***
+
+* In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions (not apply for patch versions).
+
 
 # Create Jira Filter
-* In Jira go to Filter -> Advance Issue Search.
+* In Jira go to Filter -> Create filter.
 * Filter by _fix version_ and _Android App project_.
+  * **Patch** versions, filter by issue type: bug.
+  * **Release** versions, filter by issue type bug and feature.
 * Create the filter by pressing _Save as_ button and adding a name (ie: Patch 2.5.2).
 * Once is created, go to details -> Edit permissions:
   * Viewers: Group - Jira software users.

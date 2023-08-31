@@ -116,15 +116,15 @@ Paste this content in Project `root>whatsnew>whatsnew-en-US`
 # Committing changes
 Commit all these changes in release branch with the message: `build: xx.xx release`
 
-# Merge to main
-After committing changes, C.I will run, once it's passed, proceed to **merge release branch** into **main** and **develop**. 
-For this task, launch manually **EndRegression** Job from Bitrise with the release branch as parameter.
+# Merge release
+After committing changes: 
+* Open a **pull request** to main, C.I will run, wait it pass.
+* Merge **release branch** into **main**.
+* Merge **main** into **develop**.
+* For the merge tasks, launch manually **EndRegression** Job from Bitrise with the release branch as parameter. If the job fails, means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
+* In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `develop` branch instead of `release/xx`.
 
-If jobs fails means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
-
-In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `develop` branch instead of `release/xx`.
-
-**Note**: Please keep in mind that after the merge to develop is done, you will need to check in  `gradle/libs.versions.toml`:
+After the merges are done, you will need to check in **develop** branch, in the file `gradle/libs.versions.toml` that:
 * The _dhis2sdk_ version targets to the next release version of the SDK. 
 * Check _vName_ version targets to the next release version of the app.
 * Increase vCode number.

@@ -118,7 +118,6 @@ Commit all these changes in release branch with the message: `build: xx.xx relea
 
 # Merge release
 After committing changes: 
-* In **main**, create release **tag** with the release version ie: `2.8.2`.
 * Open a **pull request** to main, C.I will run, wait it pass.
 * Merge **release branch** into **main**.
 * Merge **main** into **develop**.

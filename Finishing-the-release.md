@@ -118,10 +118,10 @@ Commit all these changes in release branch with the message: `build: xx.xx relea
 
 # Merge release
 After committing changes: 
+* In **main**, create release tag with the release version ie: `2.8.2`.
 * Open a **pull request** to main, C.I will run, wait it pass.
 * Merge **release branch** into **main**.
 * Merge **main** into **develop**.
-* For the merge tasks, launch manually **EndRegression** Job from Bitrise with the release branch as parameter. If the job fails, means that one of the destination branches has conflicts with the release branch, if this occurs, please solve conflicts manually and repeat the process.
 * In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `develop` branch instead of `release/xx`.
 
 After the merges are done, you will need to check in **develop** branch, in the file `gradle/libs.versions.toml` that:

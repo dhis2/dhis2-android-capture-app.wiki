@@ -26,7 +26,7 @@ The **testing** panel are the steps that the developers and testers needs to fol
 ### In Review 
 **Pull request**
 * Before opening a PR make sure that you:
- * Cover all new and modified code with Unit texts even more if the code has any logic.
+ * Cover all new and modified code with Unit tests even more if the code has any logic.
  * Run ktlint autoformatting.
  * Perform a self review of your code.
  * Execute and test your own issue.
@@ -39,6 +39,6 @@ The **testing** panel are the steps that the developers and testers needs to fol
 
 **Code reviews**
 * Reviewer script will set external variables with the slack usernames of the reviewers. Then, the slack message will tag them.
-* APK train leaves on friday at 15:00, if an issue has not been merged by that time it will have to wait till next week.
+* APK train leaves on Friday at 15:00, if an issue has not been merged by that time it will have to wait till next week.
 * By default the work context won’t be broken unless self-decided or by team consensus 
 * On the days before the release the team can decide to be more or less strict with the above points

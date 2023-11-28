@@ -119,8 +119,8 @@ Commit all these changes in release branch with the message: `build: xx.xx relea
 # Merge release
 After committing changes: 
 * Open a **pull request** to main, C.I will run, wait it pass.
-* Merge **release branch** into **main**.
-* Merge **main** into **develop**.
+* Merge **release branch** into **main**. (as a normal commit)
+* Merge **main** into **develop**. (as a normal commit)
 * In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `develop` branch instead of `release/xx`.
 
 After the merges are done, you will need to check in **develop** branch, in the file `gradle/libs.versions.toml` that:
@@ -137,7 +137,7 @@ After the merges are done, you will need to check in **develop** branch, in the 
 Once we have **confirmation** to perform the release:
 * In Google Play developer console, move APK to production track.
 * In Github, publish the draft.
-* In Jira, inisde Android App project -> Releases: Select the current release and release it!.
+* In Jira, inside Android App project -> Releases: Select the current release and release it!.
 
 # Monitoring
 Once the release is live, is time to check that everything is working as expected:

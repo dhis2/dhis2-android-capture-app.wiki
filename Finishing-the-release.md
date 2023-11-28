@@ -119,14 +119,12 @@ Commit all these changes in release branch with the message: `build: xx.xx relea
 # Merge release
 After committing changes: 
 * Open a **pull request** to main, C.I will run, wait it pass.
-* Merge **release branch** into **main**. (as a normal commit)
-* Merge **main** into **develop**. (as a normal commit)
+* Merge **release branch** into **main**. (no squash).
+* Create a branch from **develop** rebase with **main**, solve conflicts and check:
+  * The _dhis2sdk_ version targets to the next release version of the SDK ([Last snapshot version](https://oss.sonatype.org/content/repositories/snapshots/org/hisp/dhis/android-core/)). 
+  * _vName_ version targets to the next release version of the app (XX.XX-Dev).
+* Then merge (no squash) this branch into **develop**.
 * In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `develop` branch instead of `release/xx`.
-
-After the merges are done, you will need to check in **develop** branch, in the file `gradle/libs.versions.toml` that:
-* The _dhis2sdk_ version targets to the next release version of the SDK. 
-* Check _vName_ version targets to the next release version of the app.
-* Increase vCode number.
 ***
 
 # Publishing
@@ -135,7 +133,7 @@ After the merges are done, you will need to check in **develop** branch, in the 
 * Run **GithubDeployment** job on Bitrise, check that there is a draft release for the version.
 
 Once we have **confirmation** to perform the release:
-* In Google Play developer console, move APK to production track.
+* In Google Play developer console, move APK to production track at **99% of rollout**.
 * In Github, publish the draft.
 * In Jira, inside Android App project -> Releases: Select the current release and release it!.
 
@@ -144,4 +142,4 @@ Once the release is live, is time to check that everything is working as expecte
 * Check Sentry releases section to see the crash free rate, it shouldn't decrease.
 * Check Sentry issues section for new issues or existing happening again.
 * In check Google play reviews and in DHIS2 community if there is any specific issue reported by users.
-* Once adoption is over 25%, and everything works as expected, we can set the release as success.
+* Once adoption is over 15%, and everything works as expected, we can **update the rollout to 100%**.

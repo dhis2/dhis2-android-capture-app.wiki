@@ -5,8 +5,6 @@ This process will create the release branch from a **baseBranch** generating a n
 
 * Launch **Release start** job in **Github Actions** with the parameters:
   * Use workflow from: the **baseBranch**. 
-  * Release version name: the **vName**.
+  * Release version name: the new release version (ie: 2.9.1).
+  * Development version name: the next development version which will remain on the base branch (ie: 2.10-DEV).
 * In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `release/xx` branch instead of `develop`.
-* In **baseBranch** branch, edit `libs.versions.toml` vName to the next version plus -Dev suffix (ie: 2.10-DEV). Commit and push changes.
-* In **releaseBranch** branch, edit `libs.versions.toml` vName to the release version (ie: 2.9.1). Commit and push changes with the message: **Starting next development version XX.X**.
-

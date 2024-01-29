@@ -118,7 +118,7 @@ Commit all these changes in release branch with the message: `build: xx.xx relea
 
 # Merge release
 After committing changes: 
-* Open a **pull request** to main, C.I will run, wait it pass.
+* Open a **pull request** to main, C.I will run, wait for it to pass.
 * Merge **release branch** into **main**. (no squash).
 * Create a branch from **develop** rebase with **main**, solve conflicts and check:
   * The _dhis2sdk_ version targets to the next release version of the SDK ([Last snapshot version](https://oss.sonatype.org/content/repositories/snapshots/org/hisp/dhis/android-core/)). 

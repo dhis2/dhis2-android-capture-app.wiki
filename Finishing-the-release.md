@@ -1,6 +1,7 @@
 # Check release branch is updated with:
 * In root project `gradle/libs.versions.toml` check:
   * Update SDK dependency _dhis2sdk_ to the **SDK release version**.
+  * Version code needs to be updated to +1.
 
 
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions (not apply for patch versions).

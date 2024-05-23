@@ -7,7 +7,7 @@
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions (not apply for patch versions).
 
 
-# Create Jira Filter
+# Create Jira Filter (CONSIDER REMOVE)
 * In Jira go to Filter -> Create filter.
 * Filter by _fix version_ and _Android App project_.
   * **Patch** versions, filter by issue type: bug.
@@ -20,11 +20,6 @@
 ***
 
 # Github notes 
-## For patch versions
-Run **Github Actions** job **Generate Notes** with:
-* _Use workflow from_: the release branch.
-* _Jira filter id_: The id of the previous created filter.
-
 
 ## For release versions
 
@@ -121,17 +116,15 @@ Commit all these changes in release branch with the message: `build: xx.xx relea
 After committing changes: 
 * Open a **pull request** to main, C.I will run, wait for it to pass.
 * Merge **release branch** into **main**. (no squash).
-* Create a branch from **develop** rebase with **main**, solve conflicts and check:
-  * The _dhis2sdk_ version targets to the next release version of the SDK ([Last snapshot version](https://oss.sonatype.org/content/repositories/snapshots/org/hisp/dhis/android-core/)). 
-  * _vName_ version targets to the next release version of the app (XX.XX-Dev).
+* Open a **pull request** to develop, C.I will run, wait for it to pass.
+* Merge **release branch** into **develop**. (no squash).
+* Open new PR than changes _vName_ version to the next release version of the app (XX.XX-Dev).
 * Then merge (no squash) this branch into **develop**.
-* In Bitrise, modify the scheduled job **ReadyForTestingAPK** to run in `develop` branch instead of `release/xx`.
 ***
 
 # Publishing
 
-* Run **DeployToPlayStore** job on Bitrise, check In Google Play developer console that uploaded APK is in alpha track.
-* Run **GithubDeployment** job on Bitrise, check that there is a draft release for the version.
+* Run **Deploy Release** job on Github check In Google Play developer console that uploaded APK is in alpha track and check that there is a draft release for the version.
 
 Once we have **confirmation** to perform the release:
 * In Google Play developer console, move APK to production track at **99% of rollout**.

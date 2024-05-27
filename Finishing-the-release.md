@@ -82,6 +82,9 @@ Update _new features_ link and _bug fixes link_ with the ones that appears at th
 **Important** Google Play has a 500 character limitation so we have to summarize main features from release documents.
 Notes example for "feature releases":
 
+# Google Play images
+**Important** Ot is mandatory to update the Google Play images for the store listing if provided by the design team. This process should be reviewed and publish at the same time as the apk.
+
 ``` 
 This new version includes the following features:
 - User experience and user interface improvements.

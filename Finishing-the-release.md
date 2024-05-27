@@ -82,9 +82,6 @@ Update _new features_ link and _bug fixes link_ with the ones that appears at th
 **Important** Google Play has a 500 character limitation so we have to summarize main features from release documents.
 Notes example for "feature releases":
 
-# Google Play images
-**Important** Ot is mandatory to update the Google Play images for the store listing if provided by the design team. This process should be reviewed and publish at the same time as the apk.
-
 ``` 
 This new version includes the following features:
 - User experience and user interface improvements.
@@ -123,6 +120,10 @@ After committing changes:
 * Merge **release branch** into **develop**. (no squash).
 * Open new PR than changes _vName_ version to the next release version of the app (XX.XX-Dev).
 * Then merge (no squash) this branch into **develop**.
+***
+
+# Google Play images
+**Important** It is mandatory to update the Google Play images for the store listing if provided by the design team. This process should be reviewed and publish at the same time as the apk.
 ***
 
 # Publishing

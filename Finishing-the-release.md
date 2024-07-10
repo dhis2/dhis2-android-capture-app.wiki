@@ -19,7 +19,17 @@
 * Once is saved, you will see the filter id in the url.
 ***
 
-# Github notes 
+# Github notes
+
+## For path versions
+
+Get release notes from Jira.
+* In Jira go to Releases
+* Search for version to release and click
+* Click on Release Notes 
+* In formatting options select only bugs
+* Copy in Markdown format and save it
+* Paste the release notes in `root>RELEASE.md`
 
 ## For release versions
 

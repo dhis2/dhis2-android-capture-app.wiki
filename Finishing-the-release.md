@@ -138,11 +138,16 @@ After committing changes:
 
 # Publishing
 
-* Run **Deploy Release** job on Github check In Google Play developer console that uploaded APK is in alpha track and check that there is a draft release for the version.
+* Run **Deploy Release** job on GitHub check In Google Play developer console that uploaded APK is in alpha track and check that there is a draft release for the version. **Deploy Release** parameters are:
+  * Branch: The branch where the release should be deployed (main).
+  * Enable GitHub release: If we want to release the version in GitHub.
+  * Enable Google Play Release: If we want to release the version in GitHub.
+  * Tag: Release version tag.
+  * Is the new version a patch: If it's true release notes will be generated automatically.
 
 Once we have **confirmation** to perform the release:
 * In Google Play developer console, move APK to production track at **99% of rollout**.
-* In Github, publish the draft.
+* In GitHub, publish the draft.
 * In Jira, inside Android App project -> Releases: Select the current release and release it!.
 
 # Monitoring

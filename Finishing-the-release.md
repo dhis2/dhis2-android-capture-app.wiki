@@ -21,19 +21,9 @@
 
 # Github notes
 
-## For path versions
+For a feature **release** you will need to do it manually. Contact @marta / @jose for this. Take the release notes from [Android releases repository](https://github.com/dhis2/dhis2-releases/tree/master/android-releases)
 
-Get release notes from Jira.
-* In Jira go to Releases
-* Search for version to release and click
-* Click on Release Notes 
-* In formatting options select only bugs
-* Copy in Markdown format and save it
-* Paste the release notes in `root>RELEASE.md`
-
-## For release versions
-
-For a feature release you will need to do it manually. Contact @marta / @jose for this. Take the release notes from [Android releases repository](https://github.com/dhis2/dhis2-releases/tree/master/android-releases)
+For a **patch** version, you can get it from Jira release notes.
 
 In `root>RELEASE.md` modify using the following template:
 ```
@@ -55,11 +45,13 @@ In `root>RELEASE.md` modify using the following template:
 </table>
 ```
 
-### [TITLE]
+## [TITLE]
 First line **must** contain release title with the target version: `Android Capture App for DHIS 2 (vX.XX)` with a blank space after it.
 
-### [SUMMARY]
+## [SUMMARY]
+### For Releases
 Paste the following content:
+
 ```
 The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.
 The app is compatible and we support <strong>2.35</strong>, <strong>2.34</strong>, <strong>2.33</strong>.  And has no breaking changes with <strong>2.32</strong>, <strong>2.31</strong>, <strong>2.30</strong> and <strong>2.29</strong>.
@@ -71,10 +63,25 @@ Update compatible versions with the three last ones:
 Update no breaking changes with the one that is no longer supported:
 `In this example 2.33 will move from compatible versions to no breaking changes.`
 
-### [CONTENT] 
+### For Patch versions
+Paste the following content:
+```
+This is a patch version of the <strong>DHIS2 Android App</strong> It builds upon the last version including bug fixes that couldn't wait to the next version. 
+It includes no functional improvements neither changes in the User Interface. It means that yours users can update without experiencing any change in the UI. 
+```
+
+## [CONTENT] 
+### For Releases
 In android release document ([example for 2.4](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)) copy features content in raw mode (exclude Header info and Release info).
 
-### Update Jira filters link
+### For Patch versions
+* In Jira go to Releases
+* Search for version to release and click
+* Click on Release Notes 
+* In formatting options select only bugs
+* Copy in Markdown format, save and paste it.
+
+## Update Jira filters link
 At the bottom of the content body, paste the following paragraphs:
 
 ```
@@ -143,7 +150,7 @@ After committing changes:
   * Enable GitHub release: If we want to release the version in GitHub.
   * Enable Google Play Release: If we want to release the version in GitHub.
   * Tag: Release version tag.
-  * Is the new version a patch: If it's true release notes will be generated automatically. For now this flag should not be triggered until we improve the notes generation, there is an [issue](https://dhis2.atlassian.net/browse/ANDROAPP-6339) for that.
+  * Is the new version a patch: If it's true release notes will be generated automatically. For now this flag **should not be triggered** until we improve the notes generation, there is an [issue](https://dhis2.atlassian.net/browse/ANDROAPP-6339) for that.
 
 Once we have **confirmation** to perform the release:
 * In Google Play developer console, move APK to production track at **99% of rollout**.

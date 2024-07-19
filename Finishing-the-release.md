@@ -7,7 +7,7 @@
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions (not apply for patch versions).
 
 
-# Create Jira Filter (CONSIDER REMOVE)
+# Create Jira Filter
 * In Jira go to Filter -> Create filter.
 * Filter by _fix version_ and _Android App project_.
   * **Patch** versions, filter by issue type: bug.
@@ -143,7 +143,7 @@ After committing changes:
   * Enable GitHub release: If we want to release the version in GitHub.
   * Enable Google Play Release: If we want to release the version in GitHub.
   * Tag: Release version tag.
-  * Is the new version a patch: If it's true release notes will be generated automatically.
+  * Is the new version a patch: If it's true release notes will be generated automatically. For now this flag should not be triggered until we improve the notes generation, there is an [issue](https://dhis2.atlassian.net/browse/ANDROAPP-6339) for that.
 
 Once we have **confirmation** to perform the release:
 * In Google Play developer console, move APK to production track at **99% of rollout**.

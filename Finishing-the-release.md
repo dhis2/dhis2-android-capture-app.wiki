@@ -145,7 +145,7 @@ After committing changes:
 
 # Publishing
 
-* Run **Deploy Release** job on GitHub check In Google Play developer console that uploaded APK is in alpha track and check that there is a draft release for the version. **Deploy Release** parameters are:
+* Run **Deploy Release** job on GitHub check In Google Play developer console that uploaded APK is in production and ready to send for review, check that there is a draft release for the version. **Deploy Release** parameters are:
   * Branch: The branch where the release should be deployed (main).
   * Enable GitHub release: If we want to release the version in GitHub.
   * Enable Google Play Release: If we want to release the version in GitHub.

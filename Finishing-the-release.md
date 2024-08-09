@@ -129,14 +129,14 @@ Paste this content in Project `root>whatsnew>whatsnew-en-US`
 # Committing changes
 Commit all these changes in release branch with the message: `build: xx.xx release`
 
-# Merge release
+# Merge release NO SQUASH
 After committing changes: 
-* Open a **pull request** to main, C.I will run, wait for it to pass.
-* Merge **release branch** into **main**. (no squash).
-* Open a **pull request** to develop, C.I will run, wait for it to pass.
-* Merge **release branch** into **develop**. (no squash).
+* Open a **pull request** to `main`, C.I will run, wait for it to pass. Fix conflicts or code smells.
+* Merge **release branch** into **main** via **merge strategy (NO SQUASH)**.
+* Open a **pull request** to develop, C.I will run, wait for it to pass. Fix conflicts or code smells.
+* Merge **release branch** into **develop** via **merge strategy (NO SQUASH)**
 * Open new PR than changes _vName_ version to the next release version of the app (XX.XX-Dev).
-* Then merge (no squash) this branch into **develop**.
+* Then merge (NO SQUASH) this branch into **develop**.
 ***
 
 # Google Play images

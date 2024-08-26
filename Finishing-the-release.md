@@ -1,6 +1,7 @@
 # Check release branch is updated with:
 * In root project `gradle/libs.versions.toml` check:
   * Update SDK dependency _dhis2sdk_ to the **SDK release version**.
+  * Update mobile-UI dependency _designSystem_ to the **release version**.
   * Version code needs to be updated to +1.
 
 

@@ -6,24 +6,32 @@
 
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions (not apply for patch versions).
 
+# For Patch versions
 
-# Create Jira Filter
+* In Jira go to Releases
+* Search for version to release and click
+* Click on Release Notes 
+* In formatting options select only bugs
+* Copy in Markdown format, save and paste it.
+* Paste it in  `root>RELEASE.md`.
+
+# For Releases
+
+## Create Jira Filter
 * In Jira go to Filter -> Create filter.
 * Filter by _fix version_ and _Android App project_.
   * **Patch** versions, filter by issue type: bug.
   * **Release** versions, filter by issue type bug and feature.
-* Create the filter by pressing _Save as_ button and adding a name (ie: Patch 2.5.2).
+* Create the filter by pressing _Save as_ button and adding a name (ie: Release 2.5.2).
 * Once is created, go to details -> Edit permissions:
   * Viewers: Group - Jira software users.
   * Editors: Project - Android App for DHIS2.
 * Once is saved, you will see the filter id in the url.
 ***
 
-# Github notes
+## Github notes
 
 For a feature **release** you will need to do it manually. Contact @marta / @jose for this. Take the release notes from [Android releases repository](https://github.com/dhis2/dhis2-releases/tree/master/android-releases)
-
-For a **patch** version, you can get it from Jira release notes.
 
 In `root>RELEASE.md` modify using the following template:
 ```
@@ -45,12 +53,10 @@ In `root>RELEASE.md` modify using the following template:
 </table>
 ```
 
-## [TITLE]
+### [TITLE]
 First line **must** contain release title with the target version: `Android Capture App for DHIS 2 (vX.XX)` with a blank space after it.
 
-## [SUMMARY]
-### For Releases
-Paste the following content:
+### [SUMMARY]
 
 ```
 The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.
@@ -70,18 +76,11 @@ This is a patch version of the <strong>DHIS2 Android App</strong> It builds upon
 It includes no functional improvements neither changes in the User Interface. It means that yours users can update without experiencing any change in the UI. 
 ```
 
-## [CONTENT] 
-### For Releases
+### [CONTENT] 
 In android release document ([example for 2.4](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)) copy features content in raw mode (exclude Header info and Release info).
 
-### For Patch versions
-* In Jira go to Releases
-* Search for version to release and click
-* Click on Release Notes 
-* In formatting options select only bugs
-* Copy in Markdown format, save and paste it.
 
-## Update Jira filters link
+### Update Jira filters link
 At the bottom of the content body, paste the following paragraphs:
 
 ```

@@ -153,7 +153,7 @@ After committing changes:
   * Is the new version a patch: If it's true release notes will be generated automatically. For now this flag **should not be triggered** until we improve the notes generation, there is an [issue](https://dhis2.atlassian.net/browse/ANDROAPP-6339) for that.
 
 Once we have **confirmation** to perform the release:
-* In Google Play developer console, move APK to production track at **99% of rollout**.
+* In Google Play developer console, if it's approved, publish changes.
 * In GitHub, publish the draft.
 * In Jira, inside Android App project -> Releases: Select the current release and release it!.
 

@@ -20,3 +20,4 @@ When code freeze starts, the release owner has to perform this process, which wi
 
 * Launch **Build Release Candidate** job in **Github Actions** to generate Release Candidate APK and share it in **#android-testing-troubleshooting** slack channel.
 * In Slack, in the **#android-app-dev** channel, write a message informing that the release has started. 
+* **TODO** modify job name "greet" in **Build release candidate job** generate apk:

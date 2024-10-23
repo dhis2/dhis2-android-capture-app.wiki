@@ -4,8 +4,6 @@ During each of the release processes the release owner will be the touch point, 
 When code freeze starts, the release owner has to perform this process, which will create the release branch from a **baseBranch** generating a new one with the format: `release/vName`.
 
 * In Mobile UI library: 
-  * **TODO** add release branch on **continuous deployment** job in **Github Actions** to trigger snapshot publication.
-  * **TODO** Create a job like **Release start** to automate these steps:
   * Create a release branch with the next release version name X.X.X-SNAPSHOT (ie:1.0.0-SNAPSHOT).
   * In develop increment release version name to the next one X.X.X-SNAPSHOT (ie: 1.0.1-SNAPSHOT).
 
@@ -20,4 +18,4 @@ When code freeze starts, the release owner has to perform this process, which wi
 
 * Launch **Build Release Candidate** job in **Github Actions** to generate Release Candidate APK and share it in **#android-testing-troubleshooting** slack channel.
 * In Slack, in the **#android-app-dev** channel, write a message informing that the release has started. 
-* **TODO** modify job name "greet" in **Build release candidate job** generate apk:
+

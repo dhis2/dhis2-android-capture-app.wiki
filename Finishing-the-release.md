@@ -7,7 +7,10 @@
 
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions (not apply for patch versions).
 
-# For Patch versions
+
+# Github notes
+
+## For Patch versions
 
 * In Jira go to Releases
 * Search for version to release and click
@@ -16,84 +19,38 @@
 * Copy in Markdown format, save and paste it.
 * Paste it in  `root>RELEASE.md`.
 
-# For Releases
+## For Releases
 
-## Create Jira Filter
-* In Jira go to Filter -> Create filter.
-* Filter by _fix version_ and _Android App project_.
-  * **Patch** versions, filter by issue type: bug.
-  * **Release** versions, filter by issue type bug and feature.
-* Create the filter by pressing _Save as_ button and adding a name (ie: Release 2.5.2).
-* Once is created, go to details -> Edit permissions:
-  * Viewers: Group - Jira software users.
-  * Editors: Project - Android App for DHIS2.
-* Once is saved, you will see the filter id in the url.
-***
-
-## Github notes
-
-For a feature **release** you will need to do it manually. Contact @marta / @jose for this. Take the release notes from [Android releases repository](https://github.com/dhis2/dhis2-releases/tree/master/android-releases)
+For a **release** you will need to do it manually. Contact Nancy for this. Take the release notes from [Android releases repository](https://github.com/dhis2/dhis2-releases/tree/master/android-releases)
 
 In `root>RELEASE.md` modify using the following template:
 ```
-[TITLE]
 <table>
-<tr> 
-<td> 
-<img src="https://s3-eu-west-1.amazonaws.com/content.dhis2.org/dhis2-android/android-chrome-384x384.png" width="800"> 
-</td> 
+<tr>
 <td>
-[SUMMARY]
+The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.
+The app is compatible and we support <strong>41</strong>, <strong>40</strong>, <strong>2.39</strong>.
 </td>
 </tr> 
 <tr> 
 <td colspan="2" bgcolor="white">
-[CONTENT]
+[THE RELEASE NOTES]
 </td>
 </tr>
 </table>
 ```
 
-### [TITLE]
-First line **must** contain release title with the target version: `Android Capture App for DHIS 2 (vX.XX)` with a blank space after it.
-
-### [SUMMARY]
-
-```
-The new <strong>DHIS2 Android App</strong> allows offline data capture across all DHIS2 data models. Data and metadata are automatically synchronized whenever there is internet access, always keeping the most relevant data for the logged user in the device.
-The app is compatible and we support <strong>2.35</strong>, <strong>2.34</strong>, <strong>2.33</strong>.  And has no breaking changes with <strong>2.32</strong>, <strong>2.31</strong>, <strong>2.30</strong> and <strong>2.29</strong>.
-```
-
-Update compatible versions with the three last ones:
+* Update compatible versions with the three last ones:
 `In this example as we release 2.4, the compatible versions would be 2.36, 2.35, 2.34.`
 
-Update no breaking changes with the one that is no longer supported:
-`In this example 2.33 will move from compatible versions to no breaking changes.`
-
-### For Patch versions
-Paste the following content:
-```
-This is a patch version of the <strong>DHIS2 Android App</strong> It builds upon the last version including bug fixes that couldn't wait to the next version. 
-It includes no functional improvements neither changes in the User Interface. It means that yours users can update without experiencing any change in the UI. 
-```
-
-### [CONTENT] 
-In android release document ([example for 2.4](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)) copy features content in raw mode (exclude Header info and Release info).
-
-
-### Update Jira filters link
-At the bottom of the content body, paste the following paragraphs:
+* At the bottom of the content body, paste the following paragraphs:
 
 ```
-You can find in Jira details on the [new features](https://dhis2.atlassian.net/issues/?filter=11918) and [bugs fixed](https://dhis2.atlassian.net/issues/?filter=11919) in this version.
+Remember to check the [Android app documentation](https://docs.dhis2.org/en/use/android-app/about-this-guide.html) for detailed information of the features included in the App and how to configure DHIS2 to use it.
 
-Remember to check the [documentation](https://www.dhis2.org/android-documentation) for detailed information of the features included in the App and how to configure DHIS2 to use it.
-
-Please create a [Jira](https://dhis2.atlassian.net/secure/Dashboard.jspa) Issue if you find a bug or you want to propose a new functionality. \[Project: Android App for DHIS2 | Component: AndroidApp].
+For support contact us at [DHIS2 community](https://community.dhis2.org) if you have any issue.
 ```
 
-Update _new features_ link and _bug fixes link_ with the ones that appears at the bottom of the [release document](https://github.com/dhis2/dhis2-releases/blob/2.4/android-releases/2.4/ReleaseNote-2.4.0.md)
-***
 
 # Google Play release notes
 **Important** Google Play has a 500 character limitation so we have to summarize main features from release documents.

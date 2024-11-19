@@ -41,7 +41,7 @@ The app is compatible and we support <strong>41</strong>, <strong>40</strong>, <
 ```
 
 * Update compatible versions with the three last ones:
-`In this example as we release 2.4, the compatible versions would be 2.36, 2.35, 2.34.`
+`In this example as we release 3.1.0, the compatible versions would be 2.39, 40, 41.`
 
 * At the bottom of the content body, paste the following paragraphs:
 

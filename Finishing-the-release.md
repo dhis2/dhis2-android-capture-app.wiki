@@ -111,7 +111,6 @@ After committing changes:
   * Enable GitHub release: If we want to release the version in GitHub.
   * Enable Google Play Release: If we want to release the version in GitHub.
   * Tag: Release version tag.
-  * Is the new version a patch: If it's true release notes will be generated automatically. For now this flag **should not be triggered** until we improve the notes generation, there is an [issue](https://dhis2.atlassian.net/browse/ANDROAPP-6339) for that.
 
 Once we have **confirmation** to perform the release:
 * In Google Play developer console, if it's approved, publish changes.

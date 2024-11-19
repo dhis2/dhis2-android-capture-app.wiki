@@ -1,3 +1,7 @@
+# Publish design system
+* Merge release branch into main
+* Manually Launch `continuous deployment` job from `main` branch to publish new version.
+
 # Check release branch is updated with:
 * In root project `gradle/libs.versions.toml` check:
   * Update SDK dependency _dhis2sdk_ to the **SDK release version**.

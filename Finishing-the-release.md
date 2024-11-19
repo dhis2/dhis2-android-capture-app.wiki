@@ -1,6 +1,6 @@
 # Publish design system
 * Merge release branch into main
-* Manually Launch `continuous deployment` job from `main` branch to publish new version.
+* Manually Launch `continuous deployment` job from `main` branch with release version to publish new version.
 
 # Check release branch is updated with:
 * In root project `gradle/libs.versions.toml` check:

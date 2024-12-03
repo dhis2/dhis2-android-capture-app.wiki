@@ -1,5 +1,6 @@
 # Publish design system
-* Merge release branch into main
+* Merge release branch into main (MERGE, DON'T SQUASH AND MERGE, WITHOUT REBASE OR UPDATE)
+* Merge release branch into develop(MERGE, DON'T SQUASH AND MERGE, WITHOUT REBASE OR UPDATE)
 * Manually Launch `continuous deployment` job from `main` branch with release version to publish new version.
 
 # Check release branch is updated with:

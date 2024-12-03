@@ -9,7 +9,7 @@
   * Version code needs to be updated to +1.
 
 
-* In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions (not apply for patch versions).
+* In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions (does not apply for patch versions).
 
 
 # Github notes

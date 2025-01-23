@@ -25,6 +25,10 @@ In your newly created module, add the `commons` module as a dependency to access
     }
     ```
 
+### Configuration Adjustments
+
+Depending on your Gradle version, you might need to make some configuration adjustments in the `build.gradle` file. Additionally, if you are using the version catalog, you will need to adjust the configuration accordingly.
+
 This allows you to use resources and tools provided in the `commons` module.
 
 ## Step 3: Implement the Use Case

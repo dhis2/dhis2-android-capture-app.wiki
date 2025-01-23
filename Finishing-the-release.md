@@ -4,7 +4,7 @@
 * Manually Launch `continuous deployment` job from `main` branch with release version to publish new version.
 
 # Check release branch is updated with:
-* Open a new branch from release brach and commit the following changes if needed.
+* Open a new branch from the release branch and commit the following changes if needed.
 * In root project `gradle/libs.versions.toml` check:
   * Update SDK dependency _dhis2sdk_ to the **SDK release version**.
   * Update mobile-UI dependency _designSystem_ to the **release version**.

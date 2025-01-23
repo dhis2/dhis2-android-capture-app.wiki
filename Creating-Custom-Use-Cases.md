@@ -1,5 +1,3 @@
-# Creating Custom Use Cases
-
 To create custom use cases in our DHIS2 Android Capture App, follow the steps below:
 
 ## Step 1: Create a New Module

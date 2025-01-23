@@ -8,6 +8,7 @@
   * Update SDK dependency _dhis2sdk_ to the **SDK release version**.
   * Update mobile-UI dependency _designSystem_ to the **release version**.
   * Version code needs to be updated to +1.
+  * Check version name meets with the new release version.
 
 
 * In `root>app>src>main>res>raw>testing_credentials.json` update login credentials to the three supported versions (does not apply for patch versions).

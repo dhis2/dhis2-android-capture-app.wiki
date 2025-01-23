@@ -30,3 +30,4 @@
     * [Feature template](https://github.com/dhis2/dhis2-android-capture-app/wiki/Jira-feature-template)
   * [Github](https://github.com/dhis2/dhis2-android-capture-app/wiki/Github-issue-reporting)
 * [Contributions](https://github.com/dhis2/dhis2-android-capture-app/wiki/Contributions)
+* [Creating custom use cases](https://github.com/dhis2/dhis2-android-capture-app/wiki/Creating-Custom-Use-Cases)

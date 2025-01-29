@@ -2,6 +2,7 @@
 * Merge release branch into main (MERGE, DON'T SQUASH AND MERGE, WITHOUT REBASE OR UPDATE)
 * Merge release branch into develop(MERGE, DON'T SQUASH AND MERGE, WITHOUT REBASE OR UPDATE)
 * Manually Launch `continuous deployment` job from `main` branch with release version to publish new version.
+* > Check release notes in github draft release and modify with Jira release notes if needed
 
 # Check release branch is updated with:
 * Open a new branch from the release branch and commit the following changes if needed.

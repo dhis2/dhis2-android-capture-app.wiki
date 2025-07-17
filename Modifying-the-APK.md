@@ -83,7 +83,7 @@ How you should fill this file depends on the provider you are using. The followi
 ```
 For OpenID providers it is **recommended** to use the discoveryUri parameter if possible instead of the authorizationUrl and tokenUrl.
 
-The next step is to modify the **AndroidManifest.xml** file. In this file you will find the following code and will need to replace the scheme so that the android app can be relaunched after a successful login.
+The next step is to include the following activity in the **AndroidManifest.xml** file. You will need to replace the scheme so that the android app can be relaunched after a successful login.
 
 ```xml
 <activity   android:name="net.openid.appauth.RedirectUriReceiverActivity"

@@ -1,1 +1,0 @@
-To know more about the DHIS2 Android SDK visit its [github repository](https://github.com/dhis2/dhis2-android-sdk) and its [documentation](https://docs.dhis2.org/master/en/dhis2_android_sdk_developer_guide/about-this-guide.html)

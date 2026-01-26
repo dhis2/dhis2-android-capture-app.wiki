@@ -2,10 +2,6 @@
   * [Modifying the APK](https://github.com/dhis2/dhis2-android-capture-app/wiki/Modifying-the-APK)
     * [Configure OpenId / Oauth](https://github.com/dhis2/dhis2-android-capture-app/wiki/Modifying-the-APK#configure-openid--oauth)
   * [Compilation and distribution](https://github.com/dhis2/dhis2-android-capture-app/wiki/Compiling-and-distributing)
-* [Issue reporting](https://github.com/dhis2/dhis2-android-capture-app/wiki/Issue-reporting)
-  * [Jira](https://github.com/dhis2/dhis2-android-capture-app/wiki/Jira-issue-reporting)
-    * [Bug template](https://github.com/dhis2/dhis2-android-capture-app/wiki/Jira-bug-template)
-    * [Feature template](https://github.com/dhis2/dhis2-android-capture-app/wiki/Jira-feature-template)
-  * [Github](https://github.com/dhis2/dhis2-android-capture-app/wiki/Github-issue-reporting)
+
 * [Contributions](https://github.com/dhis2/dhis2-android-capture-app/wiki/Contributions)
 * [Creating custom use cases](https://github.com/dhis2/dhis2-android-capture-app/wiki/Creating-Custom-Use-Cases)

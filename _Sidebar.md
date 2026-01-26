@@ -1,5 +1,4 @@
 * [How to build the DHIS2 Android APK](https://github.com/dhis2/dhis2-android-capture-app/wiki/How-to-build-the-APK)
-  * [Getting the source code](https://github.com/dhis2/dhis2-android-capture-app/wiki/Getting-the-source-code)
   * [Working with different branches](https://github.com/dhis2/dhis2-android-capture-app/wiki/Working-with-different-branches)
   * [Modifying the APK](https://github.com/dhis2/dhis2-android-capture-app/wiki/Modifying-the-APK)
     * [Configure OpenId / Oauth](https://github.com/dhis2/dhis2-android-capture-app/wiki/Modifying-the-APK#configure-openid--oauth)
